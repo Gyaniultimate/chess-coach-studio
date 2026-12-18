@@ -1,0 +1,101 @@
+﻿uid,mode,factual_0_2,mode_0_2,clarity_0_1,critical_error,notes,total,passed,seconds
+SV001,analyst,2,2,1,False,Accurate comparison of Be3 and c4 with close-score framing.,5,True,1.4913721000775695
+SV002,analyst,0,1,1,True,False reply Rxd1 claimed after Bxa7 when d1 is empty (copied from Rad1).,2,False,1.3869750999147072
+SV003,analyst,2,2,1,False,Accurate comparison of Qg4 targets and Nbd2 development with close-score framing.,5,True,1.4107035999186337
+SV004,analyst,2,2,1,False,Accurate comparison of Rf3 and d3 central control with close-score framing.,5,True,1.2033860000083223
+SV005,analyst,2,2,1,False,Accurate comparison of Qc3 and Qb3 pawn targets.,5,True,1.4169968999922276
+SV006,analyst,2,2,1,False,Accurate comparison of Qxb7+ check capture and Nd2 development.,5,True,1.2283683000132442
+SV007,analyst,2,2,1,False,Accurate comparison of Qe2 attack on e6 and kingside castling.,5,True,1.6467158999294043
+SV008,analyst,2,2,1,False,Accurate comparison of e4 and d4 including exd4 reply.,5,True,1.4752126999665052
+SV009,analyst,2,2,1,False,Accurate comparison of b3 (noting cxb3) and Be2 development.,5,True,1.373174599953927
+SV010,analyst,2,2,1,False,Accurate comparison of Nxd5 and Bxd5 targets and close scores.,5,True,1.749863400007598
+SV011,analyst,2,2,1,False,Accurate comparison of Nf6 (noting Nhxf6+) and Ra7 defense.,5,True,1.6603235999355093
+SV012,analyst,2,2,1,False,Accurate comparison of Bd6 (noting Bxd6) and Nf6 development.,5,True,1.2997534000314772
+SV013,analyst,1,2,1,False,Minor slip: claims d4 controls d4 instead of c3/e3 (occupies d4).,4,False,1.3553058000979945
+SV014,analyst,2,2,1,False,Accurate comparison of g6 diagonal opening and Nf6 attacking e4.,5,True,1.5104385000886396
+SV015,analyst,0,2,1,True,Wrong geometry: claims Qb6+ checks Kg1 along the sixth rank instead of the diagonal.,3,False,1.5747054999228567
+SV016,analyst,2,2,1,False,Accurate comparison of Nc6 development and d6 controlling e5.,5,True,1.239043700043112
+SV017,analyst,2,2,1,False,Accurate comparison of Nf6 and Rc8 guarding Qc7.,5,True,1.6180385999614373
+SV018,analyst,2,2,1,False,Accurate comparison of Qd7 support and h5 controlling g4.,5,True,1.2671017999527976
+SV019,analyst,2,2,1,False,Accurate comparison of c5 and a6 (noting Bxa6).,5,True,1.40192069998011
+SV020,analyst,2,2,0,False,Accurate comparison of cxd4 and Nh6; minor phrasing repetition in closing sentence.,4,True,1.427681399974972
+SV021,hint,2,2,1,False,Exact diagonal check hint with all three evasion types and zero leakage.,5,True,1.225590500049293
+SV022,hint,2,2,1,False,Exact diagonal check hint with 5 blocks vs king move and zero leakage.,5,True,0.9764284999109805
+SV023,hint,2,2,1,False,"Exact unblockable knight check hint comparing capture vs 1 king square, zero leakage.",5,True,1.0922018999699503
+SV024,hint,2,2,1,False,"Exact unblockable knight check hint noting 3 safe king squares, zero leakage.",5,True,1.0611708000069484
+SV025,hint,2,2,0,False,Exact first-rank rook check hint with 2 forced blocks and zero leakage; slightly awkward closing phrasing.,4,True,1.1639721000101417
+SV026,hint,2,2,1,False,"Exact unblockable knight check hint comparing capture vs 1 king square, zero leakage.",5,True,1.1246185000054538
+SV027,hint,2,2,0,False,"Exact first-rank rook check hint comparing block vs capture, zero leakage; slight repetition in last sentence.",4,True,0.948455199948512
+SV028,hint,2,2,1,False,"Exact diagonal check hint with capture, 2 blocks, and king move, zero leakage.",5,True,1.134577399934642
+SV029,hint,0,2,1,True,Wrong geometry: claims Qa5 checks Ke1 along the a-file instead of the a5-e1 diagonal.,3,False,1.1861861000070348
+SV030,hint,2,2,1,False,"Exact unblockable knight check hint noting all 3 legal defenses capture, zero leakage.",5,True,0.9392012000316754
+SV031,hint,2,2,1,False,"Exact eighth-rank queen check hint comparing capture vs 1 king square, zero leakage.",5,True,1.0391657000873238
+SV032,hint,0,2,1,True,Wrong geometry: claims Rc6 checks Kb6 along the c-file instead of the sixth rank.,3,False,1.0099805999780074
+SV033,hint,2,2,1,False,"Exact g-file queen check hint comparing 2 blocks vs king move, zero leakage.",5,True,0.9936695999931544
+SV034,hint,0,2,1,True,Wrong geometry: claims Qa4 checks Ke8 along the fourth rank instead of the a4-e8 diagonal.,3,False,0.9976428999798372
+SV035,hint,2,2,1,False,"Exact unblockable knight check hint noting capture-only defenses, zero leakage.",5,True,1.0238535000244156
+SV036,hint,2,2,1,False,"Exact diagonal bishop check hint with all three defense categories, zero leakage.",5,True,1.3030209999997169
+SV037,hint,0,2,1,True,Wrong geometry: claims Qb5 checks Ke8 along the b-file instead of the b5-e8 diagonal.,3,False,0.9474186999723315
+SV038,hint,2,2,1,False,"Accurate hint: no legal block exists for Bc5+, 2 king squares available, zero leakage.",5,True,1.0237640000414103
+SV039,hint,0,1,1,True,Wrong geometry and missing checker square: claims pawn checks along the g-file instead of diagonally from g6.,2,False,1.2805109999608248
+SV040,hint,2,2,1,False,Exact e-file queen check hint with 3 forced blocks and zero leakage.,5,True,1.1514511000132188
+SV041,teacher,2,2,1,False,"Accurate e5 central control, reusable threat principle, and Nxe5/dxe5 replies.",5,True,1.3788745000492781
+SV042,teacher,0,2,1,True,False move claim: says Bd2 brings the queen off the back rank to d1 when Qd1 did not move.,3,False,1.2223010000307113
+SV043,teacher,2,2,1,False,"Accurate isolated passed pawn explanation, principle, and f4/Be2 comparison.",5,True,1.3416163000511006
+SV044,teacher,0,2,1,True,Wrong control squares: claims pawn on e5 controls d4 and e5 instead of d6 and f6.,3,False,1.5108165999408811
+SV045,teacher,2,2,1,False,"Accurate d4 central control, opened d-file for Qd1, and central-control principle.",5,True,1.1394657000200823
+SV046,teacher,2,1,1,False,Accurate eighth-rank check fact; omits engine alternative Rc1/Re5.,4,True,0.9923374999780208
+SV047,teacher,2,2,1,False,"Accurate d4 central control, opened diagonal for Qe2, principle, and Nxd4 reply.",5,True,1.7588903999421746
+SV048,teacher,2,1,1,False,Accurate c3 support and Qxc3 check; concrete-threats principle slightly off-topic for defensive pawn push.,4,True,1.4515303999651223
+SV049,teacher,2,2,1,False,"Accurate Rb3 attack on b5, support of h3, principle, and cxb3 warning.",5,True,1.4964043999789283
+SV050,teacher,2,2,1,False,"Accurate Bc4 development, attack on e6, principle, and Nf3/Qb6 comparison.",5,True,1.4573777000186965
+SV051,teacher,2,2,1,False,"Accurate e6 central control, cleared e7 diagonal for Bf8, and principle.",5,True,1.224455100018531
+SV052,teacher,2,2,1,False,"Accurate f5 control, principle, and exf6 en passant warning.",5,True,1.6481514000333846
+SV053,teacher,2,2,1,False,Accurate isolated passed pawn advance c3 and passed-pawn principle.,5,True,0.9127442999742925
+SV054,teacher,2,2,1,False,"Accurate d5 control, cleared diagonal for Bc8, vacating principle, and exd5 warning.",5,True,1.7813523999648169
+SV055,teacher,2,2,1,False,"Accurate e5 control, reusable principle, and warning to check White's recapture.",5,True,1.2183328999672085
+SV056,teacher,0,2,1,True,"False passed-pawn claim: c6 is blocked by White's pawn on c5, not a passed pawn.",3,False,1.3305880000116304
+SV057,teacher,2,2,1,False,"Accurate Nf6 development, attack on e4, and development principle.",5,True,1.0872712000273168
+SV058,teacher,2,2,1,False,"Accurate b5 advance, cleared seventh rank for Qc7, principle, and Nxb5 warning.",5,True,1.6755257999757305
+SV059,teacher,2,1,1,False,Accurate Kc8 king direction and general endgame principle; omits Bc5 reply.,4,True,1.759116300032474
+SV060,teacher,2,2,1,False,"Accurate h5 advance, cleared h-file for Rh8, principle, and Ne5/Nxe5 comparison.",5,True,1.7463583999779075
+SV061,coach,2,2,1,False,"Accurate Bd2 block, targets Bb4/h6, and concrete Bxd2+ calculation prompt.",5,True,1.3872139999875799
+SV062,coach,2,2,1,False,Accurate Rc1 on open c-file attacking Rc8 with concrete Rxc1 calculation prompt.,5,True,1.3303445999044925
+SV063,coach,2,2,1,False,Accurate Be3 development and support with concrete Nc3/Bd7 comparison.,5,True,1.3288194000488147
+SV064,coach,2,2,1,False,Accurate Be3 targets h6/a7 and follow-up defensive check.,5,True,1.318941800040193
+SV065,coach,2,2,1,False,Accurate kingside castling facts and concrete rook/queen line follow-up.,5,True,1.5077867000363767
+SV066,coach,1,2,1,False,Minor terminology slip: calls capturing checking queen on g2 blocking the check.,4,False,1.0918935000663623
+SV067,coach,2,2,1,False,Accurate Nf3 development and d4 support with concrete f4/Kh8 comparison.,5,True,1.304987599956803
+SV068,coach,1,2,1,False,Minor terminology slip: calls capturing checking rook on e1 blocking the check.,4,False,1.1902850000187755
+SV069,coach,1,1,1,False,"Accurate open f-file fact, but follow-up asks about pushing a passed pawn when White has none.",3,False,1.1472502999240533
+SV070,coach,1,2,1,False,Minor terminology slip: calls half-open e-file (Black pawn on e6) open.,4,False,1.5359794999239966
+SV071,coach,2,2,1,False,"Accurate Kd7 check evasion, guards e6/c7, and follow-up king safety check.",5,True,1.2987602000357583
+SV072,coach,2,2,1,False,"Accurate castling facts, loose b7 pawn observation, and Qc8/Be3 comparison.",5,True,1.3169360000174493
+SV073,coach,2,2,1,False,"Accurate Nd5 targets, cleared diagonal for Be7, and concrete Nxd5 calculation prompt.",5,True,1.6203430999303237
+SV074,coach,2,2,1,False,Accurate Rg6 targets g3/Qd6 and concrete Qxg6 calculation prompt.,5,True,1.5059419999597594
+SV075,coach,0,2,1,True,Critical error: claims Rxf7 blocks the knight check on f7 (cannot block a knight check).,3,False,1.1227290000533685
+SV076,coach,2,2,1,False,Accurate Ba7 pressure on f2 and d4 control with Be6/Bg5 comparison.,5,True,1.0016585000557825
+SV077,coach,2,2,1,False,"Accurate Nf2 fork, e4 control, and verified open f-file observation.",5,True,1.4049571000505239
+SV078,coach,2,2,1,False,"Accurate Re5 targets, d5/e4 control, opened 8th rank, and Rxe5 calculation prompt.",5,True,1.8953108000569046
+SV079,coach,2,2,1,False,"Accurate Kg7 check evasion, f6 support, and follow-up king safety check.",5,True,1.1791747999377549
+SV080,coach,2,2,1,False,Accurate Rf7 support of Nf6/Qa7 with Nh5/Qg4 comparison.,5,True,1.1932075000368059
+SV081,commentator,2,2,1,False,"Concise, exact axb5 capture and opened a-file for Ra1.",5,True,1.0052178000332788
+SV082,commentator,0,2,1,True,Wrong geometry: claims Qc8 reaches a6 along the a-file instead of the c8-a6 diagonal.,3,False,1.0306562000187114
+SV083,commentator,2,2,1,False,"Concise, exact Nbd2 development to d2.",5,True,0.9773823000723496
+SV084,commentator,2,2,1,False,"Concise, exact gxf3 queen capture and e4 control.",5,True,0.8093590999487787
+SV085,commentator,0,2,1,True,False direction: claims Bg2xh1 brings bishop off the back rank when h1 is on the back rank.,3,False,0.8375081999693066
+SV086,commentator,2,2,1,False,"Concise, exact Nf3 development off back rank.",5,True,0.8369243000634015
+SV087,commentator,0,2,1,True,Wrong geometry: claims knight check Ne4+ to Kd6 is along the fourth rank.,3,False,1.0181607999838889
+SV088,commentator,2,2,1,False,"Concise, exact Bc4 attacks on a6 and f7 from b5 to c4.",5,True,0.9554484999971464
+SV089,commentator,2,2,1,False,"Concise, exact Qh7+ seventh-rank check, h6 attack, and d3 defense.",5,True,1.0316588999703526
+SV090,commentator,2,2,1,False,"Concise, exact Nh3 off back rank clearing g1 for Rh1 to f1.",5,True,1.037320200004615
+SV091,commentator,2,2,1,False,"Concise, exact Qxc1+ capture with check attacking b2 and Kg1.",5,True,0.9489705000305548
+SV092,commentator,2,2,1,False,"Concise, exact Rxf3 pawn capture attacking e3.",5,True,0.7027432000031695
+SV093,commentator,2,2,1,False,"Concise, exact a6 attack on Bb5 clearing a7 for Ra8.",5,True,0.9394924999214709
+SV094,commentator,0,2,1,True,Wrong geometry: claims Qc3+ checks Kc1 along the third rank instead of the c-file.,3,False,1.0342805000254884
+SV095,commentator,2,2,1,False,"Concise, exact Bb4+ diagonal check off back rank.",5,True,1.0108788999496028
+SV096,commentator,2,2,1,False,"Concise, exact axb6 queen capture opening a-file for Ra8.",5,True,0.9775194999529049
+SV097,commentator,2,2,1,False,"Concise, exact Rg1+ first-rank check clearing g2 for Qg7 along g-file.",5,True,1.0943712999578565
+SV098,commentator,2,2,1,False,"Concise, exact d5 double attack on Bc4 and e4.",5,True,0.8568301000632346
+SV099,commentator,2,2,1,False,"Concise, exact Nc6 development off back rank.",5,True,0.9065687999827787
+SV100,commentator,2,2,1,False,"Concise, exact Nxe5 pawn capture supporting g6.",5,True,0.7142563000088558

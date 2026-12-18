@@ -1,0 +1,56 @@
+{
+  "model": "qwen3.5:9b",
+  "model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "tag": "dev21_base",
+  "count": 21,
+  "passed": 2,
+  "pass_rate": 0.0952,
+  "schema_pass": 21,
+  "median_seconds": 5.41,
+  "total_seconds": 123.19,
+  "passes_by_theme": {
+    "clearance": 2
+  },
+  "top_errors": [
+    [
+      "avoid claiming an only move without legal evidence",
+      12
+    ],
+    [
+      "include each referenced slot in its evidence list",
+      7
+    ],
+    [
+      "no checkmate in cited events",
+      6
+    ],
+    [
+      "mention {A1}",
+      5
+    ],
+    [
+      "mention {A5}",
+      4
+    ],
+    [
+      "empty or multiline text",
+      3
+    ],
+    [
+      "the named sacrifice is not taken in A: queen",
+      3
+    ],
+    [
+      "explain the follow-up check {A3}",
+      3
+    ],
+    [
+      "use move placeholders only",
+      3
+    ],
+    [
+      "the named sacrifice is not taken in A: knight",
+      3
+    ]
+  ]
+}

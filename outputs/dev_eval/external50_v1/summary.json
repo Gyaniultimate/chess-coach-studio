@@ -1,0 +1,32 @@
+{
+  "model": "chess-coach-qwen35:v1",
+  "model_digest": "1a5ea3fd485a20243cef28b2c2220deccc6b113673eadd187b475918974d8762",
+  "tag": "external50_v1",
+  "count": 50,
+  "passed": 41,
+  "pass_rate": 0.82,
+  "schema_pass": 50,
+  "median_seconds": 6.32,
+  "total_seconds": 328.39,
+  "passes_by_theme": {
+    "external": 41
+  },
+  "top_errors": [
+    [
+      "mention {A6}",
+      4
+    ],
+    [
+      "avoid claiming an only move without legal evidence",
+      3
+    ],
+    [
+      "explain the follow-up check {A3}",
+      1
+    ],
+    [
+      "this event is not a capture: A6",
+      1
+    ]
+  ]
+}

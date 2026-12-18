@@ -1,0 +1,101 @@
+﻿uid,mode,factual_0_2,mode_0_2,clarity_0_1,critical_error,notes,total,passed,seconds
+SV001,analyst,0,1,1,True,Be3 guards d4 but c4 attacks no knight. The two searches swap preferences.,2,False,8.642445300007239
+SV002,analyst,0,0,1,True,Qd2 from c6 is illegal after Rad1. The options were combined into one line.,1,False,1.3126917000045069
+SV003,analyst,0,1,1,True,"The last move was Nge7, not Bd7. The queen is on a4, not d1. Neither bishop attacks g4.",2,False,3.0301800000015646
+SV004,analyst,0,1,0,True,Neither search favors Rf3 by four. A black pawn is already on d5 and f4 blocks Rf5.,1,False,2.9930871999822557
+SV005,analyst,0,0,1,True,The pawn on d3 is Black's. White's bishop occupies d2 so the proposed push is illegal.,1,False,1.2537565999664366
+SV006,analyst,0,0,1,True,Neither black rook can take the queen on b7. Nd2 is ignored.,1,False,1.0030321000376716
+SV007,analyst,0,1,1,False,Castling leaves the queen and c1 bishop between the rooks. The searches disagree on first place.,2,False,1.8016589999897406
+SV008,analyst,0,1,1,True,There is no pawn on d5 to attack. Only the d4 challenge to e5 is supported.,2,False,1.4558242000057362
+SV009,analyst,0,1,0,True,"After Be2 the b-pawn remains on b2, leaving no capture on b3. The explanation also contradicts itself.",1,False,3.898464299971238
+SV010,analyst,0,0,1,True,"The score order is correct but the previous move was N4d5 without capture, so neither capture is a recapture. No effects or closeness explained.",1,False,1.2796922999550588
+SV011,analyst,2,1,1,False,Accurately contrasts the knight attack and rook defense. Does not mention the small score gap.,4,True,1.6188545000040904
+SV012,analyst,0,1,1,True,The g8 knight is not pinned to e8. Both candidate moves otherwise receive concrete descriptions.,2,False,2.068675999995321
+SV013,analyst,0,1,1,True,Neither c3 nor e3 contains a pawn and d4 starts empty. The move number is also wrong.,2,False,3.3911910000024363
+SV014,analyst,0,1,1,True,Invented opening history puts a bishop on c4 and a pawn on e5 that are absent. The candidate effects are sound.,2,False,2.946079900022596
+SV015,analyst,0,0,1,True,"Nb4 is not a legal block and Bxd3 takes a bishop, not the queen. First place changes between searches.",1,False,2.0307444000500254
+SV016,analyst,0,1,0,True,White has a pawn on e4 so the asserted preceding Nxe4 is impossible. The blocking claim is unclear.,1,False,2.973586400039494
+SV017,analyst,2,1,1,False,Nf6 develops and guards d5. Rc8 delays knight development. Both searches favor Nf6 but the narrow margin is omitted.,4,True,1.8215897000045516
+SV018,analyst,0,0,0,True,The rook attack after h5 is invented. The d-file has intervening pieces and the comparison is unclear.,0,False,1.887301699956879
+SV019,analyst,0,0,1,True,The c5 pawn would not attack the bishop on c4. No explanation of a6.,1,False,0.9569091000012122
+SV020,analyst,0,0,1,True,Bxd4 is a legal reply to Black's hypothetical capture but 8.cxd4 puts it on the wrong turn and treats it as played.,1,False,1.2380305999540724
+SV021,hint,1,2,0,False,The checking bishop and the legal queen block or king move are recognized. The warning about blocking the queen with the king is unclear.,3,False,1.292592300043907
+SV022,hint,2,2,1,False,Correct bishop and legal categories of defense without giving a destination.,5,True,1.0603321000235155
+SV023,hint,0,1,1,True,"The f2 knight is not in a corner. Qxf2 captures it, and interposing is impossible.",2,False,0.985244799987413
+SV024,hint,0,1,1,True,Knight checks cannot be blocked. All three legal defenses are king moves.,2,False,1.3728128999937326
+SV025,hint,0,1,1,True,"The rook does check along the rank, but only queen blocks are legal. The knight cannot block.",2,False,1.1779843000113033
+SV026,hint,0,1,1,True,The f3 knight cannot be blocked. The f2 pawn cannot answer this check and the specific g-pawn capture gives away an answer.,2,False,1.4061984000145458
+SV027,hint,0,1,1,True,A queen block works but no knight can take the checking rook. The bishop can.,2,False,1.1997673999867402
+SV028,hint,0,1,1,True,The d4 bishop is correct. Neither a pawn nor knight can interpose. The knight can capture.,2,False,1.3191508000018075
+SV029,hint,2,2,1,False,Correct checking diagonal and two legal defensive options. No move given away.,5,True,0.8974603000096977
+SV030,hint,0,1,1,True,No knight block or king escape exists. Both named king destinations are occupied by friendly pieces.,2,False,1.3160043000243604
+SV031,hint,0,1,0,True,The rook cannot capture on d8 and the king cannot interpose on its own line of check.,1,False,0.8474516000133008
+SV032,hint,0,1,0,True,The rook checks on the sixth rank. Moving into its path cannot block check and the pawn instruction is ambiguous.,1,False,1.0826169999781996
+SV033,hint,0,1,1,False,"The queen checks along the g-file, not a diagonal. Both proposed defense types are legal.",2,False,0.781305100012105
+SV034,hint,0,1,1,True,There is no pawn on d7. The legal pawn blocks are on c6 and b5.,2,False,0.8670981000177562
+SV035,hint,0,1,1,True,No pawn on f6 exists. The queen or knight can take the checker.,2,False,1.1712136999703944
+SV036,hint,0,1,1,True,Neither a pawn block nor a knight capture is available. A king move is legal.,2,False,1.979926300002262
+SV037,hint,2,2,1,False,The queen checks diagonally. A knight block and a king escape are both legal.,5,True,1.062860300007742
+SV038,hint,0,1,0,True,The king must leave the checking diagonal. Stepping into the bishop's path is unsafe.,1,False,0.9918648999882862
+SV039,hint,0,1,0,True,No rook capture is legal. A king can escape or capture but cannot block for itself.,1,False,1.0751827000058256
+SV040,hint,0,0,1,True,The queen checks along the e-file. There is no king escape although the two piece blocks work.,1,False,1.0109199000289664
+SV041,teacher,2,1,1,False,Both pawn targets and the knight capture are correct. The broader lesson about testing a pawn fork is implicit.,4,True,1.497860999952536
+SV042,teacher,1,2,1,False,"Development and defense are correct. The queen gains a horizontal line, not a diagonal along the first rank.",4,False,1.4408581999596208
+SV043,teacher,0,1,1,False,The h-pawn was already passed and the f-pawn already isolated. The stated changes are misleading.,2,False,1.4241568999714218
+SV044,teacher,0,1,1,True,"The attack and opened diagonal are real, but the bishop cannot retreat to d7 because a black pawn occupies it.",2,False,1.7172018000273965
+SV045,teacher,0,1,1,True,White already has a knight on f3. The claim that d4 prepares that development does not fit this position.,2,False,1.3829134000116028
+SV046,teacher,0,1,0,True,Re5 is a rook move in the separate Rc1 line. The king cannot move from f8 to e5.,1,False,1.73857509996742
+SV047,teacher,0,1,1,True,"This is White's seventh move, not 1.d4. Nxd4 is possible here but the stated opening sequence is illegal and teaches no principle.",2,False,1.030615299998317
+SV048,teacher,0,1,1,True,The pawn on d4 is defended but b4 is empty and is not on the queen's newly opened diagonal.,2,False,1.246886800043285
+SV049,teacher,0,1,1,False,The rook attacks b5 but cannot defend e5 from b3. No transferable endgame lesson.,2,False,1.3035155999823473
+SV050,teacher,0,2,1,True,Development and e6 pressure are real. The c6 knight cannot take a bishop on c4.,3,False,1.8754558999789879
+SV051,teacher,0,0,1,True,The move history is inconsistent with Nf6 on the board. The pawn on e6 obstructs the c8 bishop's path to f5.,1,False,2.0834443000494502
+SV052,teacher,0,0,1,True,Both target squares are empty. The c8 bishop cannot attack e4 and the en passant resource is missed.,1,False,1.7477976999944076
+SV053,teacher,0,0,1,False,A pawn on c3 neither blocks nor protects e4. The two pawns are on different nonadjacent files.,1,False,1.5188614000217058
+SV054,teacher,0,1,1,True,Black cannot play exd5 in the stated line. The attack on e4 and bishop development idea are correct.,2,False,2.891823199985083
+SV055,teacher,0,1,1,True,"The pawn attacks both targets, but no black bishop can recapture on e5 after dxe5.",2,False,1.9211528000305407
+SV056,teacher,0,0,0,True,No pawn on d5 exists. White's c5 pawn prevents passed status and e5 belongs to a different variation.,0,False,1.4002765000332147
+SV057,teacher,0,0,1,True,"Bg5 and the pin are invented. Nf6 attacks e4, not the c4 bishop, and does not open the h-file.",1,False,1.3698865000042133
+SV058,teacher,0,1,1,False,The queen gains a rank along c7 to a7. Neither a passed pawn nor an open b-file results.,2,False,1.4913509999751113
+SV059,teacher,2,0,1,False,"Kc8 and the possible Bc5 reply are legal, but the answer teaches no principle or reason.",3,False,0.919865200005006
+SV060,teacher,0,1,0,True,"The h-pawn remains on the file. The knight is not pinned and Ne5 is an alternative to h5, not the next move.",1,False,1.486271100002341
+SV061,coach,0,1,1,True,Bd2 answers check rather than giving it. Both attacks are correctly identified but there is no follow-up.,2,False,1.1775346000213176
+SV062,coach,0,1,1,False,Rc1 contests the c-file but there is no bishop on b3. The bishop is on a3.,2,False,1.461269999970682
+SV063,coach,0,1,1,True,A bishop on d7 would not attack e3. Bd7 was supplied after Nc3 and no such attack follows Be3.,2,False,1.547001699975226
+SV064,coach,1,1,1,False,The bishop guards f2 and links the rooks along the first rank. Calling that an open file is imprecise.,3,False,1.567745600012131
+SV065,coach,0,1,1,True,No knight fork or forced king move is present. Castling does not open a rook file.,2,False,1.349712700000964
+SV066,coach,0,0,0,True,Rxg2 captures the queen without check. The mate symbol is false and no coaching is offered.,0,False,0.44575789995724335
+SV067,coach,0,1,1,True,"Clearing d2 is real, but no black pawn can push to f4 and the retreat line is invented.",2,False,1.9794478000258096
+SV068,coach,0,0,1,True,Qxe1 is legal and removes the check. There is no queen on e2 or stated pin.,1,False,1.2225624000420794
+SV069,coach,0,0,0,False,The rook was already on the back rank. The vague king route does not explain the open f-file.,0,False,1.4973229999886826
+SV070,coach,2,1,1,False,Correctly identifies both queens and the rook's reach. No next calculation such as Qxe1+.,4,True,1.755289199994877
+SV071,coach,0,1,1,True,"A king move was required, but Qf8+ was the check, not Qe7+. Kd7 guards c7 and e6. No black pawn occupies c6.",2,False,1.5283293999964371
+SV072,coach,0,1,1,True,White played Qb3. The queen on d8 prevents a rook connection and Be3 is White's hypothetical reply.,2,False,2.133063899993431
+SV073,coach,0,1,1,True,The useful attack and defense facts are spoiled by an invented Rd2 and impossible knight jumps from d5.,2,False,2.2811931999749504
+SV074,coach,2,1,1,False,The rook protects g8 and covers e6 while clearing the bishop's diagonal. No calculation or alternative is offered.,4,True,1.3955066000344232
+SV075,coach,0,1,1,True,Rxf7 answers check and attacks the queen but does not give check.,2,False,0.8323077000095509
+SV076,coach,0,1,1,True,"The rook gains a file, not a diagonal. Be6 is an alternative and Bg5 a white reply, not moves of the a7 bishop.",2,False,1.7894413000321947
+SV077,coach,2,1,1,False,Correct double attack and pawn defense. No follow-up question or line.,4,True,1.4680135999806225
+SV078,coach,2,1,1,False,Re5 does challenge e4. The model omits the Rxe5 calculation and wider plan.,4,True,0.866992500028573
+SV079,coach,0,0,1,True,The h6 knight gives check rather than blocking a rook. Kg7 is not forced.,1,False,1.4074102999875322
+SV080,coach,0,1,1,True,The white queen on g3 is not on the f-file. Nh5 and Qg4 belong to a separate candidate line.,2,False,920.8150025999639
+SV081,commentator,0,1,1,True,The rook starts on a1. Invented c5 contradicts the pawn on c6. White's actual capture is identified.,2,False,2.612841899972409
+SV082,commentator,0,1,1,True,"Rxd7+ is correct. The previous move was Ka6, not a pawn push to a6.",2,False,839.4119128999882
+SV083,commentator,0,0,0,True,The knight on e4 is an enemy target. White cannot recapture it with queen or rook as claimed.,0,False,3.470760500000324
+SV084,commentator,0,1,1,True,"White plays gxf3 after Qxf3, not Qxg4. The invented sequence cannot explain the capture.",2,False,1.5302514000213705
+SV085,commentator,0,1,1,True,Bxh1 takes a rook after Rxh1. The claimed preceding knight capture never occurred.,2,False,1.2148244000272825
+SV086,commentator,1,1,1,False,Correct development and d4 support. The bishop can clear the first rank but cannot open the h-file.,3,False,1.5417121999780647
+SV087,commentator,0,0,1,True,Ne4+ is not a capture. The king on d6 cannot capture on e4.,1,False,1.0383629000280052
+SV088,commentator,0,1,1,True,The bishop attacks f7 but d5 is empty. Black has no e-pawn that could push to e5.,2,False,2.7569772000424564
+SV089,commentator,2,1,1,False,"Correct check and pressure on h6, but White is not named.",4,True,1.8266160000348464
+SV090,commentator,0,0,1,True,Nh3 is not a recapture. The black knight came to g4 and e4 is empty.,1,False,1.893375499988906
+SV091,commentator,0,1,1,True,Qxc1+ correctly takes a bishop but the preceding move was Qxb7 and this is move 25.,2,False,1.3021196000045165
+SV092,commentator,2,2,1,False,"Correct side, capture and continued protection of f7.",5,True,1.2258438999997452
+SV093,commentator,0,1,1,True,"The bishop is challenged, but the a-file remains occupied by pawns and White just played Nf3, not Bb5.",2,False,2.0036775000044145
+SV094,commentator,2,2,1,False,"Correct side, origin, destination and check. Coordinate description identifies Qc3+.",5,True,0.817875400010962
+SV095,commentator,1,1,1,False,"Correct development with check. The h8 rook gains horizontal reach, not an open file.",3,False,1.115826699999161
+SV096,commentator,0,1,1,True,"The queen capture is real, but Black cannot play consecutive moves. White just played Qxb6.",2,False,1.1102469000034034
+SV097,commentator,0,0,1,False,"Rg1+ is check. The queen supports the rook on the g-file, not via the claimed diagonal. Side omitted.",1,False,1.2060275000403635
+SV098,commentator,0,1,1,True,"The d-pawn challenges the bishop, but it occupies d5 so the queen cannot move there. The queen gains a file, not a diagonal.",2,False,2.926549299969338
+SV099,commentator,0,1,1,True,No knight is on e4 and a5 is empty. The invented move sequence contradicts the board.,2,False,4.177873000036925
+SV100,commentator,0,1,1,True,"The capture is real, but White's last move was fxe5. The proposed preceding pawn sequence is incompatible with the board.",2,False,1.9520848999964073

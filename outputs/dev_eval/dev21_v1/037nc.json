@@ -1,0 +1,15 @@
+{
+  "uid": "037nc",
+  "theme": "deflection",
+  "side": "Black",
+  "prompt_sha256": "aa49ed9fd81df5177079ae58ec7f837df2cc48c3f4f5027cbab654359a09840a",
+  "raw": "{\"forcing_mechanism\": [\"A1\", \"A2\", \"A3\", \"A4\", \"A5\", \"A6\", \"A7\", \"A8\", \"A9\", \"A10\"], \"pattern\": \"Clear the rook\u2019s path with a pawn check\", \"blunder_contrast\": [\"C1\", \"C2\", \"C3\"], \"commentary\": [\"After {C1} the king takes your rook with {C2}.\", \"Use {A1} to check the king and draw the king away with {A2}.\", \"Now {A3} takes the rook and {A5} takes a pawn for a material lead.\"]}",
+  "errors": [
+    "mention {A9}"
+  ],
+  "passed": false,
+  "seconds": 4.087539599975571,
+  "prompt_tokens": 999,
+  "generated": 150,
+  "reason": "stop"
+}

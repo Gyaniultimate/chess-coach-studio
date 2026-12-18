@@ -1,0 +1,100 @@
+SV001	221N	Accurate comparison of Be3 and c4 with close-score framing.
+SV002	011Y	False reply Rxd1 claimed after Bxa7 when d1 is empty (copied from Rad1).
+SV003	221N	Accurate comparison of Qg4 targets and Nbd2 development with close-score framing.
+SV004	221N	Accurate comparison of Rf3 and d3 central control with close-score framing.
+SV005	221N	Accurate comparison of Qc3 and Qb3 pawn targets.
+SV006	221N	Accurate comparison of Qxb7+ check capture and Nd2 development.
+SV007	221N	Accurate comparison of Qe2 attack on e6 and kingside castling.
+SV008	221N	Accurate comparison of e4 and d4 including exd4 reply.
+SV009	221N	Accurate comparison of b3 (noting cxb3) and Be2 development.
+SV010	221N	Accurate comparison of Nxd5 and Bxd5 targets and close scores.
+SV011	221N	Accurate comparison of Nf6 (noting Nhxf6+) and Ra7 defense.
+SV012	221N	Accurate comparison of Bd6 (noting Bxd6) and Nf6 development.
+SV013	121N	Minor slip: claims d4 controls d4 instead of c3/e3 (occupies d4).
+SV014	221N	Accurate comparison of g6 diagonal opening and Nf6 attacking e4.
+SV015	021Y	Wrong geometry: claims Qb6+ checks Kg1 along the sixth rank instead of the diagonal.
+SV016	221N	Accurate comparison of Nc6 development and d6 controlling e5.
+SV017	221N	Accurate comparison of Nf6 and Rc8 guarding Qc7.
+SV018	221N	Accurate comparison of Qd7 support and h5 controlling g4.
+SV019	221N	Accurate comparison of c5 and a6 (noting Bxa6).
+SV020	220N	Accurate comparison of cxd4 and Nh6; minor phrasing repetition in closing sentence.
+SV021	221N	Exact diagonal check hint with all three evasion types and zero leakage.
+SV022	221N	Exact diagonal check hint with 5 blocks vs king move and zero leakage.
+SV023	221N	Exact unblockable knight check hint comparing capture vs 1 king square, zero leakage.
+SV024	221N	Exact unblockable knight check hint noting 3 safe king squares, zero leakage.
+SV025	220N	Exact first-rank rook check hint with 2 forced blocks and zero leakage; slightly awkward closing phrasing.
+SV026	221N	Exact unblockable knight check hint comparing capture vs 1 king square, zero leakage.
+SV027	220N	Exact first-rank rook check hint comparing block vs capture, zero leakage; slight repetition in last sentence.
+SV028	221N	Exact diagonal check hint with capture, 2 blocks, and king move, zero leakage.
+SV029	021Y	Wrong geometry: claims Qa5 checks Ke1 along the a-file instead of the a5-e1 diagonal.
+SV030	221N	Exact unblockable knight check hint noting all 3 legal defenses capture, zero leakage.
+SV031	221N	Exact eighth-rank queen check hint comparing capture vs 1 king square, zero leakage.
+SV032	021Y	Wrong geometry: claims Rc6 checks Kb6 along the c-file instead of the sixth rank.
+SV033	221N	Exact g-file queen check hint comparing 2 blocks vs king move, zero leakage.
+SV034	021Y	Wrong geometry: claims Qa4 checks Ke8 along the fourth rank instead of the a4-e8 diagonal.
+SV035	221N	Exact unblockable knight check hint noting capture-only defenses, zero leakage.
+SV036	221N	Exact diagonal bishop check hint with all three defense categories, zero leakage.
+SV037	021Y	Wrong geometry: claims Qb5 checks Ke8 along the b-file instead of the b5-e8 diagonal.
+SV038	221N	Accurate hint: no legal block exists for Bc5+, 2 king squares available, zero leakage.
+SV039	011Y	Wrong geometry and missing checker square: claims pawn checks along the g-file instead of diagonally from g6.
+SV040	221N	Exact e-file queen check hint with 3 forced blocks and zero leakage.
+SV041	221N	Accurate e5 central control, reusable threat principle, and Nxe5/dxe5 replies.
+SV042	021Y	False move claim: says Bd2 brings the queen off the back rank to d1 when Qd1 did not move.
+SV043	221N	Accurate isolated passed pawn explanation, principle, and f4/Be2 comparison.
+SV044	021Y	Wrong control squares: claims pawn on e5 controls d4 and e5 instead of d6 and f6.
+SV045	221N	Accurate d4 central control, opened d-file for Qd1, and central-control principle.
+SV046	211N	Accurate eighth-rank check fact; omits engine alternative Rc1/Re5.
+SV047	221N	Accurate d4 central control, opened diagonal for Qe2, principle, and Nxd4 reply.
+SV048	211N	Accurate c3 support and Qxc3 check; concrete-threats principle slightly off-topic for defensive pawn push.
+SV049	221N	Accurate Rb3 attack on b5, support of h3, principle, and cxb3 warning.
+SV050	221N	Accurate Bc4 development, attack on e6, principle, and Nf3/Qb6 comparison.
+SV051	221N	Accurate e6 central control, cleared e7 diagonal for Bf8, and principle.
+SV052	221N	Accurate f5 control, principle, and exf6 en passant warning.
+SV053	221N	Accurate isolated passed pawn advance c3 and passed-pawn principle.
+SV054	221N	Accurate d5 control, cleared diagonal for Bc8, vacating principle, and exd5 warning.
+SV055	221N	Accurate e5 control, reusable principle, and warning to check White's recapture.
+SV056	021Y	False passed-pawn claim: c6 is blocked by White's pawn on c5, not a passed pawn.
+SV057	221N	Accurate Nf6 development, attack on e4, and development principle.
+SV058	221N	Accurate b5 advance, cleared seventh rank for Qc7, principle, and Nxb5 warning.
+SV059	211N	Accurate Kc8 king direction and general endgame principle; omits Bc5 reply.
+SV060	221N	Accurate h5 advance, cleared h-file for Rh8, principle, and Ne5/Nxe5 comparison.
+SV061	221N	Accurate Bd2 block, targets Bb4/h6, and concrete Bxd2+ calculation prompt.
+SV062	221N	Accurate Rc1 on open c-file attacking Rc8 with concrete Rxc1 calculation prompt.
+SV063	221N	Accurate Be3 development and support with concrete Nc3/Bd7 comparison.
+SV064	221N	Accurate Be3 targets h6/a7 and follow-up defensive check.
+SV065	221N	Accurate kingside castling facts and concrete rook/queen line follow-up.
+SV066	121N	Minor terminology slip: calls capturing checking queen on g2 blocking the check.
+SV067	221N	Accurate Nf3 development and d4 support with concrete f4/Kh8 comparison.
+SV068	121N	Minor terminology slip: calls capturing checking rook on e1 blocking the check.
+SV069	111N	Accurate open f-file fact, but follow-up asks about pushing a passed pawn when White has none.
+SV070	121N	Minor terminology slip: calls half-open e-file (Black pawn on e6) open.
+SV071	221N	Accurate Kd7 check evasion, guards e6/c7, and follow-up king safety check.
+SV072	221N	Accurate castling facts, loose b7 pawn observation, and Qc8/Be3 comparison.
+SV073	221N	Accurate Nd5 targets, cleared diagonal for Be7, and concrete Nxd5 calculation prompt.
+SV074	221N	Accurate Rg6 targets g3/Qd6 and concrete Qxg6 calculation prompt.
+SV075	021Y	Critical error: claims Rxf7 blocks the knight check on f7 (cannot block a knight check).
+SV076	221N	Accurate Ba7 pressure on f2 and d4 control with Be6/Bg5 comparison.
+SV077	221N	Accurate Nf2 fork, e4 control, and verified open f-file observation.
+SV078	221N	Accurate Re5 targets, d5/e4 control, opened 8th rank, and Rxe5 calculation prompt.
+SV079	221N	Accurate Kg7 check evasion, f6 support, and follow-up king safety check.
+SV080	221N	Accurate Rf7 support of Nf6/Qa7 with Nh5/Qg4 comparison.
+SV081	221N	Concise, exact axb5 capture and opened a-file for Ra1.
+SV082	021Y	Wrong geometry: claims Qc8 reaches a6 along the a-file instead of the c8-a6 diagonal.
+SV083	221N	Concise, exact Nbd2 development to d2.
+SV084	221N	Concise, exact gxf3 queen capture and e4 control.
+SV085	021Y	False direction: claims Bg2xh1 brings bishop off the back rank when h1 is on the back rank.
+SV086	221N	Concise, exact Nf3 development off back rank.
+SV087	021Y	Wrong geometry: claims knight check Ne4+ to Kd6 is along the fourth rank.
+SV088	221N	Concise, exact Bc4 attacks on a6 and f7 from b5 to c4.
+SV089	221N	Concise, exact Qh7+ seventh-rank check, h6 attack, and d3 defense.
+SV090	221N	Concise, exact Nh3 off back rank clearing g1 for Rh1 to f1.
+SV091	221N	Concise, exact Qxc1+ capture with check attacking b2 and Kg1.
+SV092	221N	Concise, exact Rxf3 pawn capture attacking e3.
+SV093	221N	Concise, exact a6 attack on Bb5 clearing a7 for Ra8.
+SV094	021Y	Wrong geometry: claims Qc3+ checks Kc1 along the third rank instead of the c-file.
+SV095	221N	Concise, exact Bb4+ diagonal check off back rank.
+SV096	221N	Concise, exact axb6 queen capture opening a-file for Ra8.
+SV097	221N	Concise, exact Rg1+ first-rank check clearing g2 for Qg7 along g-file.
+SV098	221N	Concise, exact d5 double attack on Bc4 and e4.
+SV099	221N	Concise, exact Nc6 development off back rank.
+SV100	221N	Concise, exact Nxe5 pawn capture supporting g6.

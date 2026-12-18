@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chess Coach · Pilot review</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:3vw;max-width:1140px;background:#f4f2ec;color:#173331;font:16px/1.55 system-ui}
+h1,h2{font-family:Georgia;font-weight:normal;line-height:1.1}h1{font-size:clamp(32px,5vw,56px);margin:10px 0}h2{font-size:29px}
+section{background:white;padding:clamp(14px,2vw,30px);border:1px solid #d8ded9;border-radius:16px;margin:22px 0}
+button,select{color:inherit;font:inherit;padding:7px 12px;border:1px solid #bed0c9;border-radius:7px;background:white;margin:3px;max-width:98%;cursor:pointer}
+button:hover,button.active{background:#12564c;color:white}button:disabled{opacity:.45;cursor:default}small{letter-spacing:2px;color:#366259;font-weight:700}
+#grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:3vw}#board{display:grid;grid-template-columns:repeat(8,1fr);background:#234f48;border:5px solid #234f48;border-radius:7px}
+#board span{aspect-ratio:1;display:grid;place-items:center;font:clamp(18px,4vw,46px)/1 "Segoe UI Symbol",sans-serif;background:#efdec1;color:#172725}
+#board .dark{background:#7aa095}#board .white{color:white;text-shadow:0 1px 2px #000,1px 0 2px #000}
+table{width:100%;border-collapse:collapse}td,th{padding:7px 3px;text-align:left;border-bottom:1px solid #dde5e1}
+label{display:block}#lesson{font:21px/1.5 Georgia}#reason{font-size:14px}summary{cursor:pointer;font-weight:600}#log{color:#9a411e}
+@media(max-width:730px){#grid{grid-template-columns:1fr}#board{max-width:430px}#board span{font-size:min(9vw,43px)}}
+</style>
+<small>CHESS COACH &nbsp; / &nbsp; STOCKFISH 19</small>
+<h1>Position & lesson review</h1>
+<p id="summary"></p>
+<section><details open><summary>Engine results by theme</summary><table><thead><tr><th>Theme</th><th>Analysed</th><th>Matched</th><th>Stable</th></tr></thead><tbody id="themes"></tbody></table>
+<p>Matched means the first move agrees with Lichess. Stable positions passed the search checks. Neither measure certifies a lesson.</p></details>
+<details><summary>Positions needing engine review</summary><div id="issues"></div></details></section>
+<section><small>LESSON AUDIT</small><h2 id="heading"></h2>
+<select id="pick" aria-label="Position"></select><button id="next">Next position →</button>
+<div id="grid"><div><div id="board"></div><p id="turn"></p><div id="moves"></div></div>
+<div><p id="lesson"></p><details><summary>Local judge feedback</summary><p id="reason"></p></details>
+<p id="policy"></p>
+<div id="audit"><label><input type="checkbox" id="facts"> Every factual claim matches the board</label>
+<label><input type="checkbox" id="idea"> The key idea and move order are correct</label>
+<label><input type="checkbox" id="useful"> The explanation helps a club player</label>
+<button id="approve">Approve</button><button id="reject">Reject</button><button id="undo">Clear</button></div>
+<p id="log"></p><button id="download">Save review JSON</button>
+<p>Decisions stay in this tab until downloaded. Save before closing. No model training runs here.</p></div></div></section>
+<script>
+const data=/*DATA*/, $=id=>document.getElementById(id), responses=new Map(), fields=['facts','idea','useful'];
+const list=data.items.sort((a,b)=>Number(b.allow)-Number(a.allow));
+$('summary').textContent=data.stats.frames+' positions · '+data.stats.plies+' half-moves replayed · '+data.issues.length+' engine flags · '+list.length+' lessons reviewed by model';
+for(const [name,r] of Object.entries(data.stats.themes)){
+ const row=$('themes').insertRow();for(const t of [name,r.total,r.agreed,r.eligible])row.insertCell().textContent=t
+}
+for(const r of data.issues){let p=document.createElement('p');p.textContent=r.uid+' — '+r.reasons.join(', ');$('issues').append(p)}
+list.forEach((x,i)=>$('pick').add(new Option(x.uid+' · '+x.group+' · '+x.status.replaceAll('_',' '),i)));
+function draw(fen){
+ $('board').replaceChildren();let i=0;
+ for(let c of fen.split(' ')[0].replaceAll('/','').replace(/[1-8]/g,d=>'.'.repeat(+d))){
+ let s=document.createElement('span');if((Math.floor(i/8)+i)%2)s.classList.add('dark');
+ if(c!=='.'){s.textContent='♚♛♜♝♞♟'['kqrbnp'.indexOf(c.toLowerCase())];if(c===c.toUpperCase())s.classList.add('white')}
+ s.title='abcdefgh'[i%8]+(8-Math.floor(i/8));$('board').append(s);i++}
+ $('turn').textContent=(fen.split(' ')[1]==='w'?'White':'Black')+' to move · White at bottom';
+}
+function show(){
+ let r=list[+$('pick').value];$('heading').textContent=r.uid+' · '+r.status.replaceAll('_',' ');
+ $('lesson').textContent=r.lesson;$('reason').textContent=r.judge;draw(r.start);
+ $('moves').replaceChildren();for(let [name,events] of Object.entries(r.lines)){
+ let p=document.createElement('p');p.textContent=({A:'Best',B:'Runner-up',C:'Alternative'})[name]+' ';
+ for(let e of [{san:'Start',fen:r.start},...events]){
+ let b=document.createElement('button');b.textContent=e.san;b.onclick=()=>{draw(e.fen);document.querySelectorAll('#moves button').forEach(x=>x.classList.toggle('active',b===x))};p.append(b)}
+ $('moves').append(p)}
+ $('audit').hidden=!r.allow;$('policy').textContent=r.allow?'Replay both lines before deciding.':'Excluded from training export.';
+ let update=()=>{$('log').textContent=(responses.get(r.uid)?.decision||'No decision')+' · '+responses.size+' saved in this tab';$('approve').disabled=!fields.every(f=>$(f).checked)};
+ fields.forEach(f=>{$(f).checked=!!responses.get(r.uid)?.[f];$(f).onchange=()=>{responses.delete(r.uid);update()}});
+ for(let action of ['approve','reject'])$(action).onclick=()=>{if(r.allow)responses.set(r.uid,{uid:r.uid,fingerprint:r.fingerprint,decision:action,...Object.fromEntries(fields.map(f=>[f,$(f).checked]))});update()};
+ $('undo').onclick=()=>{responses.delete(r.uid);show()};update()
+}
+$('pick').onchange=show;$('next').onclick=()=>{$('pick').selectedIndex=($('pick').selectedIndex+1)%list.length;show()};
+$('download').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify([...responses.values()])],{type:'application/json'}));a.download='chess-review.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+show();
+</script></html>

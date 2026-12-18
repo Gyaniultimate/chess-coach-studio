@@ -1,0 +1,44 @@
+{
+  "model": "chess-coach-qwen35:v2",
+  "model_digest": "aa159097945ddf06d62d73c46185edd7f582afa0468da99eb88cafc6289853f9",
+  "tag": "dev21_v2",
+  "count": 21,
+  "passed": 11,
+  "pass_rate": 0.5238,
+  "schema_pass": 21,
+  "median_seconds": 3.96,
+  "total_seconds": 91.38,
+  "passes_by_theme": {
+    "pin": 4,
+    "fork": 2,
+    "smotheredMate": 2,
+    "clearance": 2,
+    "quietMove": 1
+  },
+  "top_errors": [
+    [
+      "avoid claiming an only move without legal evidence",
+      5
+    ],
+    [
+      "explain the double check",
+      2
+    ],
+    [
+      "mention {A8}",
+      2
+    ],
+    [
+      "mention {A6}",
+      1
+    ],
+    [
+      "no checkmate in cited events",
+      1
+    ],
+    [
+      "mention {A9}",
+      1
+    ]
+  ]
+}

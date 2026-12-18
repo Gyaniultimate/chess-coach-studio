@@ -1,0 +1,53 @@
+# Gukesh, D. vs. Sindarov, Javokhir — FIDE World Championship 2026 (Round 6)
+**Result:** `0-1` | **Model:** `chess-coach-qwen35:v2` | **Mode:** `broadcast` | **Direct LLM:** `49/50` | **Verified Fallbacks:** `1` | **Avg Latency:** `1.11s`
+
+- **`1. e4`** (`+0.32`, Best Move, *commentator*): White's e4 opens the diagonal for the bishop on f1 toward d3. After this, Black can reply c5.
+- **`1... c5`** (`+0.25`, Best Move, *commentator*): Black's c5 opens the diagonal for the queen on d8 toward a5. After this, White can reply Nf3.
+- **`2. Nf3`** (`+0.33`, Best Move, *commentator*): White's Nf3 develops the knight from g1 to f3 and supports the pawn on d2. Black can reply d6.
+- **`2... g6`** (`+0.45`, Good, *commentator*): Black's g6 opens the diagonal for the bishop on f8 toward h6.
+- **`3. d4`** (`+0.47`, Excellent, *commentator*): White's d4 controls central space on d4. Because Black can legally answer with cxd4, calculate the recapture before relying on the pawn.
+- **`3... cxd4`** (`+0.31`, Best Move, *commentator*): Black's cxd4 captures the pawn on d4. White can reply Qxd4, though a capture only opens lines for the capturing piece.
+- **`4. Qxd4`** (`+0.35`, Best Move, *commentator*): White's Qxd4 captures the pawn on d4. The move also attacks both the pawn on a7 and the pawn on d7.
+- **`4... Nf6`** (`+0.32`, Best Move, *commentator*): Black's Nf6 develops the knight from g8 to f6 and attacks the pawn on e4. White can answer Qa4, which attacks the knight on f6.
+- **`5. e5`** (`+0.06`, Good, *commentator*): White's e5 attacks the knight on f6. A pawn or piece attack only gains value once the target cannot capture the attacker.
+- **`5... Nc6`** (`+0.08`, Best Move, *commentator*): Black's Nc6 develops the knight from b8 to c6 and attacks both the queen on d4 and the pawn on e5. After White's possible reply Qa4, compare the resulting piece activity.
+- **`6. Qa4`** (`+0.31`, Best Move, *commentator*): White's Qa4 attacks both the knight on c6 and the pawn on a7. Stockfish rates this move as best, though Black can reply Nd5.
+- **`6... Nd5`** (`+0.14`, Best Move, *commentator*): Black's Nd5 brings the knight off the back rank to d5. After White's possible reply Qb3, Black can continue developing.
+- **`7. Bd2`** (`+0.21`, Best Move, *commentator*): White's Bd2 develops the bishop from c1 to d2. Black can reply Bg7.
+- **`7... Bg7`** (`0.00`, Best Move, *commentator*): Black's Bg7 attacks the pawn on e5. After White's possible reply Nc3, the rook on h8 gains control of the e-file.
+- **`8. Nc3`** (`-0.02`, Best Move, *commentator*): White's Nc3 develops the knight from b1 to c3 and attacks the knight on d5. Black can reply Nb6.
+- **`8... Nb6`** (`+0.03`, Best Move, *commentator*): Black's Nb6 attacks the queen on a4. After White's possible reply Qf4, compare the resulting piece activity.
+- **`9. Qf4`** (`+0.32`, Best Move, *commentator*): White's Qf4 attacks the pawn on f7. After Black's possible reply d6, compare the resulting piece activity.
+- **`9... O-O`** (`+0.28`, Excellent, *commentator*): Black plays O-O, which moves the king to g8 and brings the rook to f8. The move also clears e8 so the queen on d8 reaches f8 along the eighth rank.
+- **`10. O-O-O`** (`+0.02`, Good, *commentator*): White plays O-O-O, which moves the king to c1 and brings the rook to d1.
+- **`10... f6`** (`+0.11`, Excellent, *commentator*): Black's f6 attacks the pawn on e5. The move also opens the f-file for the rook on f8 toward f6. White can answer Qxf6, so compare recapturing the queen with a pawn.
+- **`11. exf6`** (`+0.26`, Best Move, *commentator*): White's exf6 captures the pawn on f6. The move also attacks both the pawn on e7 and the bishop on g7. Black can reply Rxf6, though White still controls the open f-file with the queen on f4.
+- **`11... Rxf6`** (`+0.12`, Best Move, *commentator*): Black's Rxf6 captures the pawn on f6. The move also attacks the queen on f4. White can reply Qh4, though Black has a concrete capture available with Rxf6.
+- **`12. Qg3`** (`+0.18`, Best Move, *commentator*): White's Qg3 attacks the pawn on g6. After Black's possible reply d5, compare the resulting piece activity.
+- **`12... d5`** (`-0.05`, Best Move, *commentator*): Black's d5 opens the d-file for the queen on d8 toward d6. White can answer h4, so compare recapturing the pawn with a developing move.
+- **`13. Be3`** (`+0.27`, Excellent, *commentator*): White's Be3 attacks the knight on b6. The move also clears d2 so the rook on d1 reaches d3 along the d-file.
+- **`13... Rxf3`** (`-0.30`, Best Move, *commentator*): Black's Rxf3 captures the knight on f3. The move also attacks both the pawn on f2 and the bishop on e3. White can answer Qxf3, so compare recapturing the queen with a counterattack.
+- **`14. Qxf3`** (`-0.23`, Best Move, *commentator*): White's Qxf3 captures the rook on f3. After Black's possible reply d4, compare the resulting piece activity.
+- **`14... d4`** (`0.00`, Best Move, *commentator*): Black's d4 attacks both the knight on c3 and the bishop on e3. White can answer Nb5, though Black could also choose to capture the pawn on d4 with Bxd4.
+- **`15. Ne4`** (`-0.07`, Excellent, *commentator*): White's Ne4 brings the knight off the back rank to e4. The move also reinforces the pawn on f2.
+- **`15... Be6`** (`-0.64`, Excellent, *commentator*): Black's Be6 attacks the pawn on a2. A pawn or piece capture removes the target from the board, whereas a check or attack keeps tension alive.
+- **`16. Bf4`** (`-0.56`, Best Move, *commentator*): White's Bf4 brings the bishop off the back rank to f4. After Black can reply Rc8, the bishop still controls key diagonals from f4.
+- **`16... Bd5`** (`+0.03`, Inaccuracy, *coach*) *(Stockfish preferred `Rc8`)*: Bd5 attacks both the pawn on a2 and the knight on e4. Compare this with Stockfish's choice Rc8 and check how you would answer Ng5.
+- **`17. a3`** (`+0.64`, Best Move, *commentator*): White's a3 gains space on the a-file. After this, Black can reply Rc8.
+- **`17... Qd7`** (`-0.54`, Best Move, *commentator*): Black's Qd7 supports the bishop on d5 and the knight on c6. Stockfish rates this move as slightly better than Stockfish's choice, though White can reply Bg3.
+- **`18. Nc5`** (`0.00`, Best Move, *commentator*): White's Nc5 attacks both the pawn on b7 and the queen on d7. After Black's possible reply Qc8, the knight remains active on c5.
+- **`18... Qc8`** (`-0.08`, Best Move, *commentator*): Black's Qc8 supports the knight on c6 and the pawn on b7. After this, White could answer Ne4.
+- **`19. Ne4`** (`0.00`, Best Move, *commentator*): White's Ne4 brings the knight off the back rank to e4. The move also supports the pawn on f2, though Black can answer Qe6.
+- **`19... Na5`** (`+0.24`, Good, *commentator*): Black's Na5 brings the knight off the back rank to a5. The move also clears c6 so the queen on c8 reaches c2 along the c-file.
+- **`20. Bd3`** (`-0.21`, Best Move, *commentator*): White's Bd3 brings the bishop off the back rank to d3. After Black can reply Qc6, the rook on d1 is now active on the open d-file.
+- **`20... Qc6`** (`+0.17`, Excellent, *commentator*): Black's Qc6 attacks the pawn on c2. The move also brings the queen off the back rank to c6.
+- **`21. Qe2`** (`-0.80`, Mistake, *coach*) *(Stockfish preferred `Rhe1`)*: With Qe2, White reinforces the rook on d1 and the pawn on c2. Compare this to Stockfish's choice Rhe1, where Black can answer e5.
+- **`21... Nac4`** (`-0.66`, Excellent, *commentator*): Black's Nac4 attacks both the pawn on b2 and the pawn on a3. The move also develops the knight from a5 to c4.
+- **`22. Rde1`** (`-1.26`, Inaccuracy, *coach*) *(Stockfish preferred `b3`)*: Rde1 reinforces the rook on h1 and the queen on e2. Compare this with Stockfish's choice b3, where Black can reply Nxa3.
+- **`22... Rc8`** (`-1.37`, Best Move, *commentator* *(safeguard fallback)*): Black's Rc8 reinforces the queen on c6. Watch for White's possible reply h4.
+- **`23. Qg4`** (`-3.77`, Blunder, *coach*) *(Stockfish preferred `h4`)*: Qg4 attacks both the pawn on g6 and the rook on c8 and clears e2 so the bishop on d3 reaches f1 along the diagonal. Compare this with Stockfish's choice h4, where Black can answer Na4.
+- **`23... Na4`** (`-4.19`, Best Move, *commentator*): Black's Na4 attacks the pawn on b2. After White's possible reply b4, compare the resulting piece activity.
+- **`24. Re2`** (`-5.69`, Mistake, *coach*) *(Stockfish preferred `b4`)*: Re2 supports the pawn on c2 and the pawn on f2. Compare this with Stockfish's choice b4 and check how you would answer Black's possible Ncb2.
+- **`24... Naxb2`** (`-6.27`, Best Move, *commentator*): Black's Naxb2 captures the pawn on b2. The move also attacks the bishop on d3 and supports the knight on c4. After White's possible reply Qh3, look at which lines Black can still use.
+- **`25. Bxc4`** (`-6.02`, Excellent, *commentator*): White's Bxc4 removes the knight on c4. The move also attacks the bishop on d5 and clears d3 so the rook on e2 can reach e3 along the e-file.
+- **`25... Qxc4`** (`-7.31`, Best Move, *commentator*): Black's Qxc4 captures the bishop on c4. The move also attacks both the pawn on c2 and the rook on e2.

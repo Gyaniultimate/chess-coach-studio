@@ -1,0 +1,48 @@
+{
+  "run": {
+    "base": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "resolved_commit": null,
+    "mode": "bf16_lora",
+    "bf16_tables": false,
+    "device": "NVIDIA A100-SXM4-80GB",
+    "train_count": 200,
+    "dev_count": 3,
+    "train_sha256": "36cce2018b09569e87a240664a9f9605c08889797eeec33d9b78f131f1d90a31",
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "lr": 0.0001,
+    "epochs": 2,
+    "accum": 8,
+    "cap": 1536,
+    "seed": 42,
+    "optim": "adamw8",
+    "total_steps": 50,
+    "warmup_steps": 3,
+    "initial_dev_nll": 1.3906633059183757
+  },
+  "total_train_seconds": 280.7,
+  "epochs": [
+    {
+      "epoch": 1,
+      "mean_train_nll": 0.7588,
+      "final_train_nll": 0.5794,
+      "dev_nll": 0.7623,
+      "epoch_seconds": 140.8,
+      "peak_allocated_GiB": 18.03,
+      "peak_reserved_GiB": 20.56,
+      "adapter_dir": "/content/work/run_v1/epoch-1"
+    },
+    {
+      "epoch": 2,
+      "mean_train_nll": 0.4725,
+      "final_train_nll": 0.4294,
+      "dev_nll": 0.7741,
+      "epoch_seconds": 139.8,
+      "peak_allocated_GiB": 18.03,
+      "peak_reserved_GiB": 20.56,
+      "adapter_dir": "/content/work/run_v1/epoch-2"
+    }
+  ]
+}

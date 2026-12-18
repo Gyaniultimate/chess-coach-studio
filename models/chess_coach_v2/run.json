@@ -1,0 +1,39 @@
+{
+  "version": "v2",
+  "base": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "mode": "qlora_nf4",
+  "bf16_tables": false,
+  "device": "NVIDIA A100-SXM4-40GB",
+  "train_count": 1100,
+  "dev_strategic_count": 100,
+  "dev_tactical_count": 3,
+  "train_sha256": "9dbc4f3aa11ba38092c039b83b568ab4e2d8cff6fd09f81299886d7b75e4a925",
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0.05,
+  "lr": 8e-05,
+  "epochs": 3,
+  "accum": 16,
+  "cap": 1536,
+  "seed": 42,
+  "optim": "adamw8",
+  "total_steps": 207,
+  "warmup_steps": 12,
+  "initial_strategic_dev": {
+    "overall": 2.3788,
+    "by_mode": {
+      "analyst": 2.2717,
+      "coach": 2.5929,
+      "commentator": 1.7464,
+      "hint": 2.7003,
+      "teacher": 2.5828
+    }
+  },
+  "initial_tactical_dev": {
+    "overall": 1.4253,
+    "by_mode": {
+      "tactical_json": 1.4253
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "sha256": "fa65a664821d81b41b5943778edc2ee40342483872816bdda676b911a05a9e7e",
+  "count": 1000,
+  "old_sha256": "36cce2018b09569e87a240664a9f9605c08889797eeec33d9b78f131f1d90a31",
+  "old_audit": "outputs/expansion_200/release_v1/audit.jsonl",
+  "draft_sha256": "0e347dd232a4af09aad6edcd18063a59731cb7fd6374f2deec3d38e12ca3262d",
+  "areas": {
+    "opening": 100,
+    "positional": 100,
+    "strategy": 100,
+    "pawns": 100,
+    "endgame": 100,
+    "defense": 100,
+    "commentary": 100,
+    "choices": 100
+  },
+  "modes": {
+    "teacher": 300,
+    "coach": 251,
+    "hint": 49,
+    "commentator": 100,
+    "analyst": 100
+  },
+  "bands": {
+    "0": 265,
+    "1": 270,
+    "2": 265
+  },
+  "sides": {
+    "white": 500,
+    "black": 500
+  },
+  "training_started": false
+}

@@ -1,0 +1,6 @@
+# Runtime, engine, and verification dependencies for Chess Coach Studio
+chess>=1.11.0
+jsonschema>=4.23.0
+zstandard>=0.23.0
+duckdb>=1.1.0
+polars>=1.0.0

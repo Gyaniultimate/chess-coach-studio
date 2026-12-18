@@ -1,0 +1,101 @@
+﻿uid,mode,factual_0_2,mode_0_2,clarity_0_1,critical_error,notes,total,passed,seconds
+SV001,analyst,1,1,1,False,"Effects of Be3 and c4 are mostly sound, but cites only the first search and claims c4 is preferred while ignoring the second search and small margin.",3,False,12.701675399963278
+SV002,analyst,0,1,1,True,"Mixes scores from different searches, calls Bxa7 significantly lower, and falsely claims Bxa7 opens lines for the rook.",2,False,5.427778099954594
+SV003,analyst,0,0,1,True,Confuses candidate Qg4 with an already played move and falsely claims Nbd2 scores significantly better in both searches.,1,False,4.512749600049574
+SV004,analyst,0,0,1,True,"Confuses candidate d3 with an already played move, ignores Rf3 leading the second search, and barely explains Rf3.",1,False,2.638825199974235
+SV005,analyst,0,0,0,True,"Confuses candidate Qc3 with an already played move, misreads -35 vs -36 as a 35 cp gap, and omits Qb3 effects.",0,False,5.243535200017504
+SV006,analyst,0,1,1,True,"Falsely claims Qxb7+ controls d5, ignores Qxb7+ leading the second search, and misreads within_30_at_both as within 30 moves.",2,False,6.822018600010779
+SV007,analyst,0,1,1,True,"Falsely claims O-O connects the rooks and opens the f-file, and ignores Qe2 leading the second search.",2,False,28.78322370001115
+SV008,analyst,0,1,1,True,"Claims d4 opens the queen to d4 which the pawn occupies, and misreads within_30_at_both as top 30 options.",2,False,11.240031900000758
+SV009,analyst,0,1,1,True,Falsely claims Be2 opens the h1 rook to the e-file and miscalculates the score gap as 17.,2,False,5.594591000000946
+SV010,analyst,0,1,1,True,Falsely claims Bxd5 blocks queen defense of e4 and cites exd5 as a White capture when White has no e-pawn.,2,False,9.198225100000855
+SV011,analyst,2,1,1,False,"Accurately describes Nf6 attacking e4 and g4 and Ra7 guarding a6, though omits the close margin between both moves.",4,True,7.718861999979708
+SV012,analyst,0,0,1,True,Falsely calls Bd6 significantly weaker when it leads the second search and omits its direct challenge to the f4 bishop.,1,False,15.377725299971644
+SV013,analyst,0,1,1,True,Falsely claims d4 challenges White's e5 pawn and misrepresents the close scores as reachable within 2 plies.,2,False,14.139732500014361
+SV014,analyst,0,1,1,True,Falsely claims Nf6 opens lines for the f8 bishop and dismisses g6 despite g6 leading the second search.,2,False,12.351294699998107
+SV015,analyst,1,1,0,False,Mixes first-search Qb6+ score with second-search Bxd3 score and omits the close margin while describing both candidates loosely.,2,False,16.76337479997892
+SV016,analyst,0,1,1,True,Falsely claims d6 opens lines for White against Black's c8 bishop and ignores d6 leading the first search.,2,False,12.552064299990889
+SV017,analyst,0,1,1,True,Falsely places Black's queen on c8 when it is on c7 and ignores the small evaluation margin.,2,False,12.520362199982628
+SV018,analyst,0,0,1,True,"Confuses candidate Qd7 with an already played move, ignores h5 leading the first search, and misstates rook lines as files.",1,False,11.200445300026331
+SV019,analyst,0,1,0,True,Falsely claims a6 opens the rook file and denies that White has an immediate Bxa6 capture.,1,False,18.415167000028305
+SV020,analyst,0,1,1,True,Falsely claims cxd4 opens lines for Black's bishops and ignores cxd4 leading the second search.,2,False,11.100241000007372
+SV021,hint,2,2,1,False,Correctly identifies the c3 bishop and all three legal defense classes without leaking a move.,5,True,4.783312299987301
+SV022,hint,0,1,1,True,Identifies the h6 bishop but recommends capturing it when no capture is legal.,2,False,5.595969100017101
+SV023,hint,0,1,1,True,Claims three legal ways and a rook capture of f2 when only queen capture or king move are legal.,2,False,7.2189273000112735
+SV024,hint,0,1,1,True,"Identifies the e4 knight but recommends illegal king squares f1, g1 and f2.",2,False,5.579116699984297
+SV025,hint,2,2,1,False,Correctly identifies the f1 rook check and the two legal blocking options without revealing moves.,5,True,18.907088899984956
+SV026,hint,2,2,1,False,Correctly identifies the f3 knight check and both legal defense classes (king move or capture) without leaking moves.,5,True,2.8657731999992393
+SV027,hint,2,2,1,False,Identifies the checking rook on the c-file and the legal block and capture categories accurately without disclosing moves.,5,True,29.852724900003523
+SV028,hint,2,2,1,False,Correctly identifies the d4 bishop check and all three legal evasion types without leaking moves.,5,True,4.696315199951641
+SV029,hint,1,2,1,False,"Identifies queen check and legal king or block options without leaking, though omits a5 and loosely calls it the long diagonal.",4,False,6.0445042999926955
+SV030,hint,2,2,1,False,Correctly identifies the c3 knight check and that three legal captures are the available defenses without leaking moves.,5,True,4.207622200017795
+SV031,hint,2,2,1,False,"Correctly identifies the d8 queen check and both legal defense classes (1 king move, 1 capture) without leaking moves.",5,True,8.405140399991069
+SV032,hint,2,2,1,False,Correctly identifies the c6 rook check and three safe king squares while correctly ruling out blocks and captures.,5,True,5.484133799967822
+SV033,hint,0,1,1,False,"Identifies the g4 queen check and king or block options, but falsely calls the g-file a diagonal and claims two different blocking pieces.",2,False,9.750778299989179
+SV034,hint,0,0,0,True,Completely hallucinates a White knight on c3 attacking Black's queen instead of the actual queen check from a4.,0,False,6.780980999988969
+SV035,hint,0,1,1,True,Identifies the e7 knight check but falsely suggests interposing a piece to block a knight check.,2,False,4.033660800021607
+SV036,hint,2,2,1,False,Correctly identifies the c6 bishop check and all three legal defense classes without leaking moves.,5,True,9.132299299992155
+SV037,hint,2,2,1,False,"Correctly identifies the b5 queen check and both legal defense classes (1 king move, 3 blocks) without leaking moves.",5,True,7.210696200025268
+SV038,hint,2,2,1,False,Correctly identifies the c5 bishop check and that only the two king moves are legal without leaking moves.,5,True,6.1644161000149325
+SV039,hint,2,2,1,False,Correctly identifies the g6 pawn check and both legal defense classes (capture or king move) without leaking moves.,5,True,4.277607099968009
+SV040,hint,0,0,0,True,Contradicts the supplied e5 queen check by claiming the b5 bishop checks and derails into raw FEN parsing until truncation.,0,False,35.614010700024664
+SV041,teacher,2,1,1,False,"Accurately explains e5 attacking d6 and f6 and distinguishes possible replies dxe5 and Nxe5, though no explicit general principle is stated.",4,True,8.19993770000292
+SV042,teacher,0,1,1,True,"Falsely claims Bd2 connects the rooks when the queen, king, bishop and knight still stand on the first rank.",2,False,7.1547276000492275
+SV043,teacher,0,1,1,True,Falsely presents f4 followed by Be2 as a line for White when Be2 is Black's reply.,2,False,6.016906499979086
+SV044,teacher,2,1,1,False,"Accurately explains e5 attacking d6, opening the f3 queen diagonal to a8, and leaving c2 undefended; principle is implicit.",4,True,7.463660099951085
+SV045,teacher,0,1,1,True,Falsely claims d4 challenges Black pawns on c5 and e5 (both absent) and that the c1 bishop can develop to d3 or d4.,2,False,6.755384700023569
+SV046,teacher,0,1,1,True,Falsely treats Re5 as a White alternative alongside Rc1 when Re5 is Black's possible reply.,2,False,7.912001999968197
+SV047,teacher,0,1,1,True,Falsely claims Nxd4 was a legal White capture alternative when Nxd4 is Black's capture of White's d4 pawn.,2,False,7.775393499992788
+SV048,teacher,0,1,1,True,Falsely claims White had Qxc3 available as an alternative when Qxc3 is Black's capture of the c3 pawn.,2,False,6.691525200032629
+SV049,teacher,0,0,1,True,"Falsely claims Rb3 is on an open file, guards e5, and attacks c4.",1,False,7.238149099983275
+SV050,teacher,0,0,0,True,Confuses stronger_line Nf3 and Qb6 as Black replies and breaks character debating the JSON input.,0,False,937.0734058999806
+SV051,teacher,2,1,1,False,Accurately explains e6 supporting d5 and freeing the f8 bishop; reusable opening principle is implicit.,4,True,11507.799991000036
+SV052,teacher,1,1,1,False,"Correctly notes f5 targets e4 and c5 is loose, but omits the immediate exf6 en passant capture and states no principle.",3,False,2882.764425100002
+SV053,teacher,0,0,0,True,"Falsely places White's king on e5, claims c3 opens d/g/h files, and breaks character debating FEN turn order.",0,False,9.849288399971556
+SV054,teacher,2,1,1,False,"Accurately explains d5 challenging e4, opening the c8 bishop, and allowing exd5; reusable principle is implicit.",4,True,1.484309299965389
+SV055,teacher,2,1,1,False,Accurately explains e5 attacking d4 and f4 while leaving e5 vulnerable to Bxe5 or Nxe5; reusable principle is implicit.,4,True,1.9498937000171281
+SV056,teacher,0,0,1,True,Falsely calls c6 a passed pawn (blocked by c5) and falsely attributes Black's alternative e5 to White.,1,False,1.6900536000030115
+SV057,teacher,0,1,1,True,Falsely claims Nf6 prepares to support a d5 pawn when Black's pawn is on d6 and d5 is empty.,2,False,2.157142400043085
+SV058,teacher,0,1,1,True,Falsely claims b5 creates a target on e4 and falsely states Black could have played White's Nxb5 capture.,2,False,1.7699694999610074
+SV059,teacher,1,1,1,False,"Correctly warns about White's Bc5 reply, but inaccurately calls moving the king from d7 to c8 centralizing.",3,False,3.1161107000079937
+SV060,teacher,0,0,1,True,Falsely claims h5 attacks Black's own knight on g4 and treats Nxe5 as a Black follow-up rather than White's reply.,1,False,3.1781420000479557
+SV061,coach,0,0,1,True,Falsely claims Bd2 blocks a check from a nonexistent black queen on h6 and misattributes Black's Bxd2+ to White.,1,False,1.7839000000385568
+SV062,coach,0,1,1,True,Falsely claims Rc1 opens an already open c-file and confuses Black's Rxc1 capture with a White option.,2,False,2.1966618999722414
+SV063,coach,0,1,1,True,Falsely attributes White's stronger alternative Nc3 to Black alongside Bd7.,2,False,2.9415673000039533
+SV064,coach,2,1,1,False,"Accurately explains Be3 guarding f2, connecting the rooks, and centralizing, though offers no follow-up calculation or question.",4,True,1.7037722999812104
+SV065,coach,0,1,1,True,Falsely describes c1-f1 as a diagonal for the bishop rather than the first rank connecting the rooks.,2,False,1.7320337999844924
+SV066,coach,0,0,1,True,"Falsely calls Rxg2 a rook sacrifice, claims White's king remains in check, and invents a forced mate sequence.",1,False,1.4614605999668129
+SV067,coach,0,1,1,True,Falsely calls Black's reply Kh8 castling short for White.,2,False,2.828925199981313
+SV068,coach,0,1,1,True,Falsely claims Qxe1 promotes to a queen when the queen simply captured on e1.,2,False,1.655128100013826
+SV069,coach,1,1,0,False,Contradictorily calls the open f-file semi-open and gives no concrete next calculation or question.,2,False,3.2280500999768265
+SV070,coach,0,1,1,True,Falsely describes Black's Qxe1+ capture as a legal capture available for White's rook.,2,False,2.3459786999737844
+SV071,coach,0,1,1,True,Reverses protection by claiming the e6 and c7 pawns protect the king on d7 rather than the king guarding them.,2,False,2.0542033999809064
+SV072,coach,0,1,1,True,Falsely attributes Black's stronger alternative Qc8 to White alongside Be3.,2,False,1.3398968999972567
+SV073,coach,0,1,1,True,"Wrong move number, falsely calls the knight loose to Black's own b3 pawn, and misstates turn order for Nxd5.",2,False,3.140513500024099
+SV074,coach,0,1,1,True,Confuses loose-piece status with c5 and e4 pawns while missing that Qxg6 immediately captures the rook.,2,False,2.2851594000239857
+SV075,coach,0,1,1,True,Falsely claims Rxf7 delivers check when White's king is on g1.,2,False,2.271026900038123
+SV076,coach,0,1,1,True,Falsely treats White's reply Bg5 as a Black alternative alongside Be6.,2,False,2.0094708999968134
+SV077,coach,0,1,1,True,Falsely calls Nf2 a knight sacrifice targeting an exposed kingside king when White's king is on c1 and f2 is undefended by White.,2,False,2.079817899968475
+SV078,coach,0,1,1,True,Invents a rook on f8 and confuses White's Rxe5 capture with a Black alternative.,2,False,1.9620478000142612
+SV079,coach,0,1,1,True,Invents a rook on h8 from the opened-line tuple for the e8 rook.,2,False,1.6320520000299439
+SV080,coach,0,1,1,True,Falsely treats White's reply Qg4 as a Black alternative alongside Nh5.,2,False,2.31936120003229
+SV081,commentator,2,2,1,False,"Accurately describes axb5 capturing a pawn, opening the a-file, and creating an isolated b5 pawn.",5,True,1.4681931000086479
+SV082,commentator,0,1,1,True,Falsely calls Rxd7+ a rook sacrifice and claims it opens lines for a rook on b7 that just moved away.,2,False,1.6366159000317566
+SV083,commentator,0,1,1,True,Falsely calls the e4 knight a pawn and invents a rook on c1.,2,False,2.253724899957888
+SV084,commentator,1,2,1,False,"Accurately notes gxf3 captures the queen and leaves c5 loose, with minor imprecision calling f3 central tension.",4,False,1.380479399987962
+SV085,commentator,2,2,1,False,Accurately describes Bxh1 taking the rook from g2 and clearing g2 with White's king on e2.,5,True,1.4108826000010595
+SV086,commentator,2,2,1,False,"Accurately describes Nf3 guarding d4, controlling e5, and preparing to castle.",5,True,1.653025199950207
+SV087,commentator,1,2,1,False,"Accurately describes Ne4+ checking d6 and attacking c5 and f6, but reverses protection by saying d2 and f2 shield the knight.",4,False,1.6559091999661177
+SV088,commentator,2,1,1,False,"Accurately describes White moving the bishop from b5 to c4 eyeing f7 and controlling d5, though omits SAN Bc4 and adds meta-phrasing.",4,True,1.4116099000093527
+SV089,commentator,2,2,1,False,Accurately describes Qh7+ checking the d7 king and attacking h6 without inventing play.,5,True,1.9485710999579169
+SV090,commentator,1,2,1,False,"Accurately describes Nh3 guarding f2, though inaccurately claims it prepares central play on d4 or e5.",4,False,1.5406927000149153
+SV091,commentator,1,2,1,False,"Accurately describes Qxc1+ capturing the bishop with check, with minor inaccuracy suggesting an interposition when only Kh2 is legal.",4,False,1.8712469000020064
+SV092,commentator,0,2,1,True,Falsely calls Rxf3 an exchange of a loose piece when the f3 pawn is undefended.,3,False,1.2584266000194475
+SV093,commentator,2,2,1,False,Accurately describes a6 challenging the b5 bishop without inventing follow-up moves.,5,True,1.8229770000325516
+SV094,commentator,1,2,1,False,"Accurately describes Qc3+ checking c1 and pressuring f3, with minor imprecision claiming control over the back rank.",4,False,1.6998039000318386
+SV095,commentator,0,2,1,True,Invents a rook on e8 from the opened-line tuple for the h8 rook.,3,False,1.485012499964796
+SV096,commentator,1,2,1,False,"Accurately describes axb6 capturing the queen and opening the a-file, with minor fluff about central tension.",4,False,1.6571891999919899
+SV097,commentator,1,2,1,False,"Correctly identifies Rg1+ check and rook sacrifice, but mislabels the g-file as a diagonal for the g7 queen.",4,False,1.7306175999692641
+SV098,commentator,0,1,1,True,Falsely treats White's legal captures Bxd5 and Nxd5 as Black choices.,2,False,2.0211663999943994
+SV099,commentator,0,2,1,True,Invents a rook on c8 from the opened-line tuple for the a8 rook.,3,False,2.017561199958436
+SV100,commentator,2,2,1,False,"Accurately describes Nxe5 capturing the pawn from d7 and influencing c4, c6 and f3.",5,True,1.4417709999834187

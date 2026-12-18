@@ -1,0 +1,28 @@
+{
+  "bundle_version": "colab_bundle_v1",
+  "base_model": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "prompt_version": "board-evidence-1",
+  "train_count": 200,
+  "dev_loss_count": 3,
+  "dev_eval_count": 21,
+  "dev_eval_themes": {
+    "pin": 4,
+    "fork": 5,
+    "smotheredMate": 4,
+    "clearance": 5,
+    "deflection": 2,
+    "quietMove": 1
+  },
+  "holdout_protected": 50,
+  "disjoint_verified": true,
+  "training_started": false,
+  "files": {
+    "train_200.jsonl": "36cce2018b09569e87a240664a9f9605c08889797eeec33d9b78f131f1d90a31",
+    "dev_loss_3.jsonl": "53b2124496937f0ee02d8937fe6e236b995fa4e10e807d8605590a4925306fa3",
+    "dev_eval_21.jsonl": "2913b84d6e0b60705c6e5d492551050b65ea9c9636853923c207f255bdbf258c",
+    "train_qwen35.py": "504bf25360583d25fec2f7438cf029623b3b7a3284aa0e0e64e5cf965b8485dc",
+    "Modelfile.ollama": "5061e1eb11327f7df9003b02b8b1a254b86809f6fbf7dfc1831c8da226942443",
+    "chess_coach_qwen35_colab.ipynb": "eb17f2c5c8490aeda1f75a5df42c8b4ee68c915a24e28d156e4266519a4782e6"
+  }
+}

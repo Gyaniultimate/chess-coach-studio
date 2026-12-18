@@ -1,0 +1,8 @@
+# Ollama Modelfile for fine-tuned Qwen3.5-9B Chess Coach
+# Matches the installed local Ollama qwen3.5:9b renderer/parser so think=false and JSON schema work identically.
+FROM ./qwen3.5-9b-chess-coach-Q4_K_M.gguf
+TEMPLATE {{ .Prompt }}
+RENDERER qwen3.5
+PARSER qwen3.5
+PARAMETER temperature 0
+PARAMETER num_ctx 4096

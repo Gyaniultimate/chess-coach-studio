@@ -1,0 +1,100 @@
+Be3 develops the bishop and supports the knight on d4. The alternative c4 controls d5 and opens the queen's route to b3. Both searches rate these plans closely.
+Rad1 challenges the rook on d3 along the open d-file, so calculate Rxd1. Bxa7 takes a pawn instead and opens the queen's diagonal to a7. The scores are close.
+Qg4 attacks e6 and g7. Nbd2 develops the b1 knight and supports the knight on f3. Both moves are competitive, with a choice between immediate pressure and development.
+Rf3 reinforces the pawns on e3 and f4. The quieter d3 uses a pawn to control e4. Neither search shows a clear preference.
+Both queen moves attack d3. Qc3 also targets c7, while Qb3 puts pressure on b6 and e6. The small score difference leaves room to choose which pawns to target.
+Qxb7+ takes a pawn with check and attacks the rook on c8. Nd2 connects the rooks. The evaluations are close, so calculate the replies to the check before choosing the capture.
+Qe2 puts pressure on e6 and backs up the bishop on d3. O-O moves the king behind the kingside pawns and brings the rook to f1. Both searches put these moves close together.
+Both pushes are competitive. With e4 White controls d5 and f5. The move d4 challenges e5 directly and opens the c1 bishop's diagonal, but Black can answer exd4.
+Both moves attack c4. After b3 Black can take the isolated pawn with cxb3. Be2 attacks c4 with the bishop and also protects the queen on f3. The engine scores are close.
+Both captures remove the knight on d5. Nxd5 attacks f6 and e7, while Bxd5 attacks e6 and b7. Black can answer either with exd5, so look beyond those immediate threats. The scores are close.
+Nf6 attacks both white knights, but either can take on f6 with check. Ra7 instead supports the knight on d7 and pawn on a6. Both searches see a close decision.
+Bd6 directly challenges White's bishop on f4 and allows Bxd6. Nf6 develops the knight and supports d5. The scores leave both options in contention.
+The push d4 controls c3 and e3 but allows Nxd4. With c5 Black controls d4 and opens the queen's diagonal to a5. The two searches rate these approaches similarly.
+Nf6 develops with an attack on e4. The alternative g6 gives the f8 bishop a route through g7 and controls f5. Both are competitive here.
+Qb6+ checks the king while attacking the knight on b3. Bxd3 takes a bishop and attacks the queen on e2, but White can reply Qxd3. The evaluations are close.
+Nc6 supports the pawns on b4 and a5 and controls d4. The move d6 reinforces c5 and frees the c8 bishop. Both choices cover e5 and score similarly.
+Nf6 brings the knight into play and guards d5. Rc8 puts the rook behind the queen on c7. The two searches show little difference in evaluation.
+Qd7 connects the rooks and guards the knight on c6. The more direct h5 gains control of g4 with a pawn. Both ideas have similar scores.
+With c5 Black contests d4 and gives the queen access to b6. The move a6 covers b5 but allows Bxa6. The evaluations are close enough to warrant checking that capture.
+After cxd4 the pawn attacks the bishop on e3, but White has several recaptures, including Nxd4. Nh6 develops the knight and reinforces f7. Both moves score similarly.
+Trace the diagonal from the bishop on c3. Can you take the bishop, block its line or move the king? Compare what each defense leaves exposed.
+The bishop on h6 is checking along a diagonal. Compare the king's escape square with the different ways to put a piece in the way.
+You can't block the knight on f2. Compare capturing it with moving the king, and check what each move leaves undefended.
+The knight on e4 is checking. You have three legal king moves. Which escape square gives the opponent the fewest follow-up checks?
+The rook on f1 has the king boxed in. Compare the two legal blocks and see which blocking piece is better protected.
+The knight on f3 gives a check you cannot block. You can move the king or take the knight in two ways. Look at the next capture before choosing.
+The rook on c1 is giving check. Compare taking the rook with either of the two ways to cut off its line.
+Follow the diagonal from the bishop on d4. Consider capturing the bishop, blocking the diagonal or stepping away with the king.
+The queen on a5 is checking from a distance. Compare king moves with blocks, paying attention to which blocking pieces would be defended.
+The knight on c3 must be taken here. You have three ways to capture it. Which leaves the best protection around your king?
+The queen on d8 is giving check. Compare taking it with the king's escape route. Check what White could recapture.
+The rook on c6 is checking. Here the king has to move. Compare its three safe squares for exposure to another check.
+Look along the checking line from the queen on g4. You can step away with the king or block the line. Which defense keeps your pieces coordinated?
+The queen on a4 is checking and your king has no escape square. Look for a block and compare how well each potential blocker would be defended.
+The knight on e7 gives a check you cannot block. Compare the two captures and look at what each capturing piece would stop defending.
+Start with the bishop on c6. Can you take it, block the diagonal or move your king? Check White's next forcing move in each case.
+The queen on b5 is giving check. You have one king move and three ways to block. Which choice limits a second check?
+The bishop on c5 controls the checking diagonal. Compare the king's two escape squares and look for White's next check.
+The pawn on g6 is the checker. You can take it or move your king. How active would the king be after each choice?
+The queen on e5 is checking. You have three legal blocks. Which one gives White the least attractive capture?
+White's e5 attacks both the knight on f6 and the pawn on d6. A pawn fork is only useful if it survives the reply. Here Black can take with either Nxe5 or dxe5.
+Bd2 develops the bishop and supports the knight on c3. Moving the bishop off c1 also connects the a1 rook with the queen on d1.
+The h5 push advances a passed pawn, but the pawn is isolated. With no neighboring pawn to support it, piece placement matters. Stockfish prefers f4 here, with Be2 one possible reply.
+The point of e5 goes beyond attacking the bishop on d6. Clearing e4 opens the queen's diagonal from f3 toward a8. Check Bxe5 before counting on the pawn to stay there.
+White's d4 takes central space and controls c5 and e5. It also clears a path for the c1 bishop, illustrating how a central pawn move can help development.
+Ra8+ uses the open a-file to check the king on f8. A check demands a reply, but sustained activity matters too. Compare the engine's choice Rc1 on the open c-file, with Re5 a possible response.
+Advancing from d3 with d4 challenges e5 and clears the queen's diagonal toward c4. The immediate test is Nxd4. Calculate that capture before deciding whether the pawn break works.
+The idea of c3 is to support d4 with a pawn and free the queen's route to b3. Black can play Qxc3, so check the safety of the supporting pawn itself.
+Rb3 attacks b5 and still guards h3 along the third rank. Before counting a pawn gain, notice that cxb3 would take the rook. Always check the destination of an active rook move.
+Bc4 develops the bishop with pressure on e6 and control of d5. Stockfish prefers developing the knight with Nf3. Compare the two setups against a possible Qb6 after Nf3.
+Black's e6 controls d5 and f5 while opening the f8 bishop's diagonal. One pawn move can prepare a central advance and make room for development.
+After f5 the pawn controls e4 and g4. Because it advanced two squares past White's e5 pawn, White can play exf6 en passant immediately. The captured pawn would come off f5.
+With c3 Black advances an isolated passed pawn. Black also has passers on e4 and f3. Compare their promotion routes to see how far the defending pieces would have to travel between them.
+Black strikes at e4 with d5 and clears the c8 bishop's diagonal. If White replies exd5, look at how the exchange changes access to the center.
+The pawn push e5 attacks the bishop on f4 and the pawn on d4. White can capture with Bxe5, Nxe5 or dxe5. Compare which piece would occupy the central square after each exchange.
+Black's c6 covers d5, but the pawn is isolated. Without a neighboring pawn to defend it, compare the king's route to it with the alternative e5, when White could play Kd5.
+Nf6 develops a knight with an attack on e4 and adds control over d5. Combining development with pressure gives White a concrete issue to consider.
+The move b5 gains control of a4 and c4 and clears the queen's line from c7 to a7. White can play Nxb5, so test the pawn's safety before relying on that extra space.
+Kc8 brings the king near b7 and b8. In a king maneuver, count how long it will take to reach weak pawns such as the isolated one on c6. Consider how Bc5 might affect that route.
+Black supports the knight on g4 with h5. A supporting pawn move is a commitment. Compare it with the engine's preference Ne5, checking the possible exchange after Nxe5.
+Bd2 blocks the check and challenges the bishop on b4. Before settling on the block, work out how you would answer Bxd2+.
+Rc1 contests the open c-file by attacking the rook on c8. If Black exchanges with Rxc1, which piece can take back?
+Be3 supports both d4 and f4. Compare it with Stockfish's choice Nc3. If Black replies Bd7, which setup gives you more useful central pressure?
+Be3 attacks two pawns, a7 and h6, and connects the rooks. Before going after either pawn, check what the bishop would stop protecting on f2.
+O-O gets the king off the open e-file and connects the rooks on c1 and f1. Now look for a file where the rooks can work together.
+Rxg2 answers the check by taking the queen. Notice the rook's new jobs on the second rank. It guards b2 and the knight on h2.
+Nf3 supports d4 and clears d2 for the c1 bishop. Stockfish prefers f4. Compare the resulting pawn control if Black answers that push with Kh8.
+Qxe1 removes the checking rook and puts the queen on the open e-file. Trace the first rank to see how the rook on a1 supports the queen.
+Rf1 shifts the rook onto the open f-file. Look up that file for an entry square and check whether Black can contest it before you advance.
+Re1 attacks the queen on e5, but a queen under attack can sometimes take the attacker. Calculate Qxe1+ before assuming you have gained time.
+Kd7 steps out of check and keeps both c7 and e6 defended. Check which lines White could use to reach the king on the open d-file.
+O-O moves the king to g8 and brings the rook to f8. Before castling automatically, compare Stockfish's preferred Qc8 and consider White's possible Be3.
+Nd5 attacks the knight on c3 and pawn on e3 while guarding the bishop on e7. Start by calculating Nxd5, since White can remove the attacking knight.
+Rg6 attacks the queen on d6 and the pawn on g3. Check Qxg6 first. Does the pressure justify putting the rook where the queen can take it?
+Rxf7 takes the checking knight and attacks the queen on b7. Calculate Qxf7 before deciding how favorable the exchange is.
+Ba7 keeps pressure on f2 and clears the open d-file for the rook on d8. Stockfish prefers Be6. Compare the bishop's role there if White plays Bg5.
+Nf2 forks the rooks on d1 and h1 while guarding the pawn on e4. Before counting a material gain, check White's forcing replies.
+Re5 challenges the rook on e4 along the open e-file. Calculate Rxe5 and check what a rook exchange would mean for your passed pawn on d4.
+Kg7 answers the check and brings both white knights on g6 and h6 within the king's reach. Check which squares White protects before trying to take either knight.
+Rf7 guards the knight on f6 and the pawn on g7. Compare that defensive setup with Stockfish's choice Nh5, when White could respond Qg4.
+White plays axb5, taking a pawn and opening the a-file for the rook. Black can answer cxb5.
+Rxd7+ takes a pawn with check. White's rook now controls d5 and d4 down the open file.
+White's Nbd2 challenges the knight on e4 and supports the knight on f3.
+White captures the queen with gxf3. The pawn on f3 now supports e4.
+Bxh1 takes the rook in the corner. From h1 White's bishop still covers the knight on f3.
+White develops with Nf3, reinforcing d4 and controlling e5.
+Ne4+ checks the king on d6 and attacks the bishop on c5 at the same time.
+White plays Bc4, aiming at f7 in one direction and a6 in the other.
+Qh7+ checks the king across the seventh rank. White's queen also attacks h6.
+White brings the knight to the rim with Nh3, guarding f2 and looking toward f4 and g5.
+Black takes the bishop with Qxc1+, checking the king along the first rank.
+Rxf3 takes a pawn and puts the black rook next to another target on e3.
+Black challenges the bishop on b5 with a6. White has the option of Bxa6.
+Black plays Qc3+ with a check down the c-file and pressure on the pawns on b3 and f3.
+Bb4+ brings Black's bishop out from f8 with check along the diagonal to e1.
+Black captures the queen with axb6, opening the a-file for the rook on a8.
+Rg1+ puts the rook right beside the white king. Black's queen on g7 backs up the rook.
+Black's d5 attacks both the bishop on c4 and the pawn on e4. White has several ways to capture on d5.
+Black develops the queenside knight with Nc6, covering d4 and e5.
+Black plays Nxe5, taking a pawn and supporting g6 with the knight.

@@ -1,0 +1,38 @@
+{
+  "purpose": "validation only",
+  "count": 100,
+  "train_sha256": "fa65a664821d81b41b5943778edc2ee40342483872816bdda676b911a05a9e7e",
+  "selection": "2fd4813be2a1cd082573dc66abbc77709185ab06932b5422376cbd6a5df3bb5b",
+  "references": "b682e9eb8f64eb3e8a50d53690ff7a15e95b5a0f8b75125c378b91607014e400",
+  "modes": {
+    "analyst": 20,
+    "hint": 20,
+    "teacher": 20,
+    "coach": 20,
+    "commentator": 20
+  },
+  "bands": {
+    "1": 33,
+    "2": 32,
+    "0": 35
+  },
+  "topics": {
+    "choices": 20,
+    "defense": 26,
+    "pawns": 7,
+    "opening": 7,
+    "endgame": 6,
+    "strategy": 8,
+    "positional": 6,
+    "commentary": 20
+  },
+  "per_mode": {
+    "white": 10,
+    "black": 10
+  },
+  "sha256": {
+    "dev_100.jsonl": "8ec5e649c074767dac58361e68efdc57af9a2cf165cad45ba673166f48c3e836",
+    "prompts_only.jsonl": "5ed5b80f01f99489ba2440e6b8907c535bd5d2c93ea3fbf4a7e4a461537f8fbc",
+    "review.jsonl": "a9707c474d5148a59c3b03f1715b1721da5ea6ff4c79a2c72212abb9ac685124"
+  }
+}

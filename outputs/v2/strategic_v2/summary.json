@@ -1,0 +1,85 @@
+{
+  "model": "chess-coach-qwen35:v2",
+  "digest": "aa159097945ddf06d62d73c46185edd7f582afa0468da99eb88cafc6289853f9",
+  "options": {
+    "temperature": 0,
+    "seed": 29,
+    "num_ctx": 4096,
+    "num_predict": 420
+  },
+  "thinking": false,
+  "overall": {
+    "n": 100,
+    "passed": 80,
+    "critical": 15,
+    "factual_full": 80,
+    "mode_full": 94,
+    "mean": 4.56,
+    "median_s": 1.22,
+    "p95_s": 1.75,
+    "seconds": 123.9
+  },
+  "by_mode": {
+    "analyst": {
+      "n": 20,
+      "passed": 17,
+      "critical": 2,
+      "factual_full": 17,
+      "mode_full": 19,
+      "mean": 4.65,
+      "median_s": 1.41,
+      "p95_s": 1.66,
+      "seconds": 28.74
+    },
+    "hint": {
+      "n": 20,
+      "passed": 15,
+      "critical": 5,
+      "factual_full": 15,
+      "mode_full": 19,
+      "mean": 4.35,
+      "median_s": 1.05,
+      "p95_s": 1.28,
+      "seconds": 21.62
+    },
+    "teacher": {
+      "n": 20,
+      "passed": 17,
+      "critical": 3,
+      "factual_full": 17,
+      "mode_full": 17,
+      "mean": 4.55,
+      "median_s": 1.42,
+      "p95_s": 1.76,
+      "seconds": 28.13
+    },
+    "coach": {
+      "n": 20,
+      "passed": 15,
+      "critical": 1,
+      "factual_full": 15,
+      "mode_full": 19,
+      "mean": 4.65,
+      "median_s": 1.32,
+      "p95_s": 1.62,
+      "seconds": 26.68
+    },
+    "commentator": {
+      "n": 20,
+      "passed": 16,
+      "critical": 4,
+      "factual_full": 16,
+      "mode_full": 20,
+      "mean": 4.6,
+      "median_s": 0.97,
+      "p95_s": 1.04,
+      "seconds": 18.73
+    }
+  },
+  "macro_pass_pct": 80,
+  "stops": {
+    "stop": 100
+  },
+  "score_sha256": "bffb00c9090a7a97c0a61ec992379d4aa84bfeeff038798c83e59b870208c762",
+  "prompts_sha256": "5ed5b80f01f99489ba2440e6b8907c535bd5d2c93ea3fbf4a7e4a461537f8fbc"
+}

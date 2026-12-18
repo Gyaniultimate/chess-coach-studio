@@ -1,0 +1,86 @@
+{
+  "model": "qwen3.5:9b",
+  "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "options": {
+    "temperature": 0,
+    "seed": 29,
+    "num_ctx": 4096,
+    "num_predict": 420
+  },
+  "thinking": false,
+  "overall": {
+    "n": 100,
+    "passed": 26,
+    "critical": 60,
+    "factual_full": 26,
+    "mode_full": 29,
+    "mean": 2.72,
+    "median_s": 4.12,
+    "p95_s": 28.78,
+    "seconds": 15905.28
+  },
+  "by_mode": {
+    "analyst": {
+      "n": 20,
+      "passed": 1,
+      "critical": 17,
+      "factual_full": 1,
+      "mode_full": 0,
+      "mean": 1.8,
+      "median_s": 11.22,
+      "p95_s": 18.42,
+      "seconds": 224.3
+    },
+    "hint": {
+      "n": 20,
+      "passed": 12,
+      "critical": 6,
+      "factual_full": 12,
+      "mode_full": 13,
+      "mean": 3.7,
+      "median_s": 6.1,
+      "p95_s": 29.85,
+      "seconds": 186.61
+    },
+    "teacher": {
+      "n": 20,
+      "passed": 5,
+      "critical": 13,
+      "factual_full": 5,
+      "mode_full": 0,
+      "mean": 2.25,
+      "median_s": 6.96,
+      "p95_s": 2882.76,
+      "seconds": 15418.04
+    },
+    "coach": {
+      "n": 20,
+      "passed": 1,
+      "critical": 18,
+      "factual_full": 1,
+      "mode_full": 0,
+      "mean": 2,
+      "median_s": 2.07,
+      "p95_s": 3.14,
+      "seconds": 42.97
+    },
+    "commentator": {
+      "n": 20,
+      "passed": 7,
+      "critical": 6,
+      "factual_full": 7,
+      "mode_full": 16,
+      "mean": 3.85,
+      "median_s": 1.65,
+      "p95_s": 2.02,
+      "seconds": 33.37
+    }
+  },
+  "macro_pass_pct": 26,
+  "stops": {
+    "stop": 99,
+    "length": 1
+  },
+  "score_sha256": "043a4822226a158be69ae62483e66cadc9e909f6217e1e726eae33f14b0f31b5",
+  "prompts_sha256": "5ed5b80f01f99489ba2440e6b8907c535bd5d2c93ea3fbf4a7e4a461537f8fbc"
+}

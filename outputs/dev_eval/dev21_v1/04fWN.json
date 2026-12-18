@@ -1,0 +1,15 @@
+{
+  "uid": "04fWN",
+  "theme": "deflection",
+  "side": "White",
+  "prompt_sha256": "d180171d39b08d2aa2f2ece164c3de54300067a0056b1be455f5865f5377779c",
+  "raw": "{\"forcing_mechanism\": [\"A1\", \"A2\", \"A3\", \"A4\", \"A5\", \"A6\", \"A7\", \"A8\", \"A9\", \"A10\"], \"pattern\": \"Draw the rook away from the queen\", \"blunder_contrast\": [\"C1\", \"C2\", \"C3\"], \"commentary\": [\"Taking the queen with {C1} lets the rook take your queen with {C2}.\", \"Use {A1} to draw the rook away from the queen with check.\", \"After {A2} your queen takes the queen with {A3} and after {A4} your bishop takes the rook with {A5}.\"]}",
+  "errors": [
+    "mention {A8}"
+  ],
+  "passed": false,
+  "seconds": 4.383233700005803,
+  "prompt_tokens": 1114,
+  "generated": 160,
+  "reason": "stop"
+}

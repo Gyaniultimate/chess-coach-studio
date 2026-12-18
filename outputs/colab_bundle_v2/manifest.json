@@ -1,0 +1,32 @@
+{
+  "bundle_version": "colab_bundle_v2",
+  "base_model": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "train_from": "original_base_checkpoint",
+  "train_count": 1100,
+  "dev_strategic_count": 100,
+  "dev_tactical_count": 3,
+  "holdout_protected": 50,
+  "disjoint_verified": true,
+  "training_started": false,
+  "recommended_hyperparams": {
+    "mode": "bf16_lora_on_a100_80gb",
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "lr": 8e-05,
+    "epochs": 3,
+    "accum": 16,
+    "cap": 1536,
+    "seed": 42,
+    "optim": "adamw8"
+  },
+  "files": {
+    "train_v2.jsonl": "9dbc4f3aa11ba38092c039b83b568ab4e2d8cff6fd09f81299886d7b75e4a925",
+    "dev_strategic_100.jsonl": "8ec5e649c074767dac58361e68efdc57af9a2cf165cad45ba673166f48c3e836",
+    "dev_tactical_3.jsonl": "53b2124496937f0ee02d8937fe6e236b995fa4e10e807d8605590a4925306fa3",
+    "train_qwen35_v2.py": "c1b50e9bc8aead34dff61ea41910ad7f7e8115c7df04579c636b37198d131283",
+    "Modelfile.v2.ollama": "715974e57636e4a7d4a09fc53eb3dd406dcf31f4135624e8c860fab4e840cc9e",
+    "chess_coach_qwen35_v2_colab.ipynb": "069b8a363bfefeffeef34bd65e07535a89e803603757b6b413190d90603a33d3"
+  }
+}

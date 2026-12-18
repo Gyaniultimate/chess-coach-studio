@@ -1,0 +1,124 @@
+{
+  "run": {
+    "version": "v2",
+    "base": "Qwen/Qwen3.5-9B",
+    "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "mode": "qlora_nf4",
+    "bf16_tables": false,
+    "device": "NVIDIA A100-SXM4-40GB",
+    "train_count": 1100,
+    "dev_strategic_count": 100,
+    "dev_tactical_count": 3,
+    "train_sha256": "9dbc4f3aa11ba38092c039b83b568ab4e2d8cff6fd09f81299886d7b75e4a925",
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "lr": 8e-05,
+    "epochs": 3,
+    "accum": 16,
+    "cap": 1536,
+    "seed": 42,
+    "optim": "adamw8",
+    "total_steps": 207,
+    "warmup_steps": 12,
+    "initial_strategic_dev": {
+      "overall": 2.3788,
+      "by_mode": {
+        "analyst": 2.2717,
+        "coach": 2.5929,
+        "commentator": 1.7464,
+        "hint": 2.7003,
+        "teacher": 2.5828
+      }
+    },
+    "initial_tactical_dev": {
+      "overall": 1.4253,
+      "by_mode": {
+        "tactical_json": 1.4253
+      }
+    }
+  },
+  "best_epoch": 1,
+  "best_combined_dev_nll": 1.8159,
+  "total_train_seconds": 3200.4,
+  "epochs": [
+    {
+      "epoch": 1,
+      "mean_train_nll": 0.7675,
+      "final_train_nll": 0.2477,
+      "strategic_dev": {
+        "overall": 2.2653,
+        "by_mode": {
+          "analyst": 2.4713,
+          "coach": 2.0887,
+          "commentator": 1.988,
+          "hint": 2.195,
+          "teacher": 2.5833
+        }
+      },
+      "tactical_dev": {
+        "overall": 0.7673,
+        "by_mode": {
+          "tactical_json": 0.7673
+        }
+      },
+      "combined_dev_nll": 1.8159,
+      "epoch_seconds": 1102.3,
+      "peak_allocated_GiB": 14.45,
+      "peak_reserved_GiB": 15.29,
+      "adapter_dir": "/content/work/run_v2/epoch-1"
+    },
+    {
+      "epoch": 2,
+      "mean_train_nll": 0.1895,
+      "final_train_nll": 0.2591,
+      "strategic_dev": {
+        "overall": 2.4572,
+        "by_mode": {
+          "analyst": 2.6574,
+          "coach": 2.3454,
+          "commentator": 2.1834,
+          "hint": 2.3835,
+          "teacher": 2.7162
+        }
+      },
+      "tactical_dev": {
+        "overall": 0.7631,
+        "by_mode": {
+          "tactical_json": 0.7631
+        }
+      },
+      "combined_dev_nll": 1.949,
+      "epoch_seconds": 1041.9,
+      "peak_allocated_GiB": 14.45,
+      "peak_reserved_GiB": 15.29,
+      "adapter_dir": "/content/work/run_v2/epoch-2"
+    },
+    {
+      "epoch": 3,
+      "mean_train_nll": 0.1308,
+      "final_train_nll": 0.1198,
+      "strategic_dev": {
+        "overall": 2.7116,
+        "by_mode": {
+          "analyst": 2.9571,
+          "coach": 2.5906,
+          "commentator": 2.4184,
+          "hint": 2.6421,
+          "teacher": 2.9498
+        }
+      },
+      "tactical_dev": {
+        "overall": 0.7782,
+        "by_mode": {
+          "tactical_json": 0.7782
+        }
+      },
+      "combined_dev_nll": 2.1316,
+      "epoch_seconds": 1055.2,
+      "peak_allocated_GiB": 14.45,
+      "peak_reserved_GiB": 15.29,
+      "adapter_dir": "/content/work/run_v2/epoch-3"
+    }
+  ]
+}

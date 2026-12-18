@@ -1,0 +1,9 @@
+# Ollama Modelfile for fine-tuned Qwen3.5-9B Chess Coach v2
+# Register alongside v1 (without removing v1):
+#   ollama create chess-coach-qwen35:v2 -f Modelfile.v2.ollama
+FROM ./qwen3.5-9b-chess-coach-v2-Q4_K_M.gguf
+TEMPLATE {{ .Prompt }}
+RENDERER qwen3.5
+PARSER qwen3.5
+PARAMETER temperature 0
+PARAMETER num_ctx 4096

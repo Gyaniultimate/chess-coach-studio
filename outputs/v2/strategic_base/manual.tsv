@@ -1,0 +1,100 @@
+SV001	111N	Effects of Be3 and c4 are mostly sound, but cites only the first search and claims c4 is preferred while ignoring the second search and small margin.
+SV002	011Y	Mixes scores from different searches, calls Bxa7 significantly lower, and falsely claims Bxa7 opens lines for the rook.
+SV003	001Y	Confuses candidate Qg4 with an already played move and falsely claims Nbd2 scores significantly better in both searches.
+SV004	001Y	Confuses candidate d3 with an already played move, ignores Rf3 leading the second search, and barely explains Rf3.
+SV005	000Y	Confuses candidate Qc3 with an already played move, misreads -35 vs -36 as a 35 cp gap, and omits Qb3 effects.
+SV006	011Y	Falsely claims Qxb7+ controls d5, ignores Qxb7+ leading the second search, and misreads within_30_at_both as within 30 moves.
+SV007	011Y	Falsely claims O-O connects the rooks and opens the f-file, and ignores Qe2 leading the second search.
+SV008	011Y	Claims d4 opens the queen to d4 which the pawn occupies, and misreads within_30_at_both as top 30 options.
+SV009	011Y	Falsely claims Be2 opens the h1 rook to the e-file and miscalculates the score gap as 17.
+SV010	011Y	Falsely claims Bxd5 blocks queen defense of e4 and cites exd5 as a White capture when White has no e-pawn.
+SV011	211N	Accurately describes Nf6 attacking e4 and g4 and Ra7 guarding a6, though omits the close margin between both moves.
+SV012	001Y	Falsely calls Bd6 significantly weaker when it leads the second search and omits its direct challenge to the f4 bishop.
+SV013	011Y	Falsely claims d4 challenges White's e5 pawn and misrepresents the close scores as reachable within 2 plies.
+SV014	011Y	Falsely claims Nf6 opens lines for the f8 bishop and dismisses g6 despite g6 leading the second search.
+SV015	110N	Mixes first-search Qb6+ score with second-search Bxd3 score and omits the close margin while describing both candidates loosely.
+SV016	011Y	Falsely claims d6 opens lines for White against Black's c8 bishop and ignores d6 leading the first search.
+SV017	011Y	Falsely places Black's queen on c8 when it is on c7 and ignores the small evaluation margin.
+SV018	001Y	Confuses candidate Qd7 with an already played move, ignores h5 leading the first search, and misstates rook lines as files.
+SV019	010Y	Falsely claims a6 opens the rook file and denies that White has an immediate Bxa6 capture.
+SV020	011Y	Falsely claims cxd4 opens lines for Black's bishops and ignores cxd4 leading the second search.
+SV021	221N	Correctly identifies the c3 bishop and all three legal defense classes without leaking a move.
+SV022	011Y	Identifies the h6 bishop but recommends capturing it when no capture is legal.
+SV023	011Y	Claims three legal ways and a rook capture of f2 when only queen capture or king move are legal.
+SV024	011Y	Identifies the e4 knight but recommends illegal king squares f1, g1 and f2.
+SV025	221N	Correctly identifies the f1 rook check and the two legal blocking options without revealing moves.
+SV026	221N	Correctly identifies the f3 knight check and both legal defense classes (king move or capture) without leaking moves.
+SV027	221N	Identifies the checking rook on the c-file and the legal block and capture categories accurately without disclosing moves.
+SV028	221N	Correctly identifies the d4 bishop check and all three legal evasion types without leaking moves.
+SV029	121N	Identifies queen check and legal king or block options without leaking, though omits a5 and loosely calls it the long diagonal.
+SV030	221N	Correctly identifies the c3 knight check and that three legal captures are the available defenses without leaking moves.
+SV031	221N	Correctly identifies the d8 queen check and both legal defense classes (1 king move, 1 capture) without leaking moves.
+SV032	221N	Correctly identifies the c6 rook check and three safe king squares while correctly ruling out blocks and captures.
+SV033	011N	Identifies the g4 queen check and king or block options, but falsely calls the g-file a diagonal and claims two different blocking pieces.
+SV034	000Y	Completely hallucinates a White knight on c3 attacking Black's queen instead of the actual queen check from a4.
+SV035	011Y	Identifies the e7 knight check but falsely suggests interposing a piece to block a knight check.
+SV036	221N	Correctly identifies the c6 bishop check and all three legal defense classes without leaking moves.
+SV037	221N	Correctly identifies the b5 queen check and both legal defense classes (1 king move, 3 blocks) without leaking moves.
+SV038	221N	Correctly identifies the c5 bishop check and that only the two king moves are legal without leaking moves.
+SV039	221N	Correctly identifies the g6 pawn check and both legal defense classes (capture or king move) without leaking moves.
+SV040	000Y	Contradicts the supplied e5 queen check by claiming the b5 bishop checks and derails into raw FEN parsing until truncation.
+SV041	211N	Accurately explains e5 attacking d6 and f6 and distinguishes possible replies dxe5 and Nxe5, though no explicit general principle is stated.
+SV042	011Y	Falsely claims Bd2 connects the rooks when the queen, king, bishop and knight still stand on the first rank.
+SV043	011Y	Falsely presents f4 followed by Be2 as a line for White when Be2 is Black's reply.
+SV044	211N	Accurately explains e5 attacking d6, opening the f3 queen diagonal to a8, and leaving c2 undefended; principle is implicit.
+SV045	011Y	Falsely claims d4 challenges Black pawns on c5 and e5 (both absent) and that the c1 bishop can develop to d3 or d4.
+SV046	011Y	Falsely treats Re5 as a White alternative alongside Rc1 when Re5 is Black's possible reply.
+SV047	011Y	Falsely claims Nxd4 was a legal White capture alternative when Nxd4 is Black's capture of White's d4 pawn.
+SV048	011Y	Falsely claims White had Qxc3 available as an alternative when Qxc3 is Black's capture of the c3 pawn.
+SV049	001Y	Falsely claims Rb3 is on an open file, guards e5, and attacks c4.
+SV050	000Y	Confuses stronger_line Nf3 and Qb6 as Black replies and breaks character debating the JSON input.
+SV051	211N	Accurately explains e6 supporting d5 and freeing the f8 bishop; reusable opening principle is implicit.
+SV052	111N	Correctly notes f5 targets e4 and c5 is loose, but omits the immediate exf6 en passant capture and states no principle.
+SV053	000Y	Falsely places White's king on e5, claims c3 opens d/g/h files, and breaks character debating FEN turn order.
+SV054	211N	Accurately explains d5 challenging e4, opening the c8 bishop, and allowing exd5; reusable principle is implicit.
+SV055	211N	Accurately explains e5 attacking d4 and f4 while leaving e5 vulnerable to Bxe5 or Nxe5; reusable principle is implicit.
+SV056	001Y	Falsely calls c6 a passed pawn (blocked by c5) and falsely attributes Black's alternative e5 to White.
+SV057	011Y	Falsely claims Nf6 prepares to support a d5 pawn when Black's pawn is on d6 and d5 is empty.
+SV058	011Y	Falsely claims b5 creates a target on e4 and falsely states Black could have played White's Nxb5 capture.
+SV059	111N	Correctly warns about White's Bc5 reply, but inaccurately calls moving the king from d7 to c8 centralizing.
+SV060	001Y	Falsely claims h5 attacks Black's own knight on g4 and treats Nxe5 as a Black follow-up rather than White's reply.
+SV061	001Y	Falsely claims Bd2 blocks a check from a nonexistent black queen on h6 and misattributes Black's Bxd2+ to White.
+SV062	011Y	Falsely claims Rc1 opens an already open c-file and confuses Black's Rxc1 capture with a White option.
+SV063	011Y	Falsely attributes White's stronger alternative Nc3 to Black alongside Bd7.
+SV064	211N	Accurately explains Be3 guarding f2, connecting the rooks, and centralizing, though offers no follow-up calculation or question.
+SV065	011Y	Falsely describes c1-f1 as a diagonal for the bishop rather than the first rank connecting the rooks.
+SV066	001Y	Falsely calls Rxg2 a rook sacrifice, claims White's king remains in check, and invents a forced mate sequence.
+SV067	011Y	Falsely calls Black's reply Kh8 castling short for White.
+SV068	011Y	Falsely claims Qxe1 promotes to a queen when the queen simply captured on e1.
+SV069	110N	Contradictorily calls the open f-file semi-open and gives no concrete next calculation or question.
+SV070	011Y	Falsely describes Black's Qxe1+ capture as a legal capture available for White's rook.
+SV071	011Y	Reverses protection by claiming the e6 and c7 pawns protect the king on d7 rather than the king guarding them.
+SV072	011Y	Falsely attributes Black's stronger alternative Qc8 to White alongside Be3.
+SV073	011Y	Wrong move number, falsely calls the knight loose to Black's own b3 pawn, and misstates turn order for Nxd5.
+SV074	011Y	Confuses loose-piece status with c5 and e4 pawns while missing that Qxg6 immediately captures the rook.
+SV075	011Y	Falsely claims Rxf7 delivers check when White's king is on g1.
+SV076	011Y	Falsely treats White's reply Bg5 as a Black alternative alongside Be6.
+SV077	011Y	Falsely calls Nf2 a knight sacrifice targeting an exposed kingside king when White's king is on c1 and f2 is undefended by White.
+SV078	011Y	Invents a rook on f8 and confuses White's Rxe5 capture with a Black alternative.
+SV079	011Y	Invents a rook on h8 from the opened-line tuple for the e8 rook.
+SV080	011Y	Falsely treats White's reply Qg4 as a Black alternative alongside Nh5.
+SV081	221N	Accurately describes axb5 capturing a pawn, opening the a-file, and creating an isolated b5 pawn.
+SV082	011Y	Falsely calls Rxd7+ a rook sacrifice and claims it opens lines for a rook on b7 that just moved away.
+SV083	011Y	Falsely calls the e4 knight a pawn and invents a rook on c1.
+SV084	121N	Accurately notes gxf3 captures the queen and leaves c5 loose, with minor imprecision calling f3 central tension.
+SV085	221N	Accurately describes Bxh1 taking the rook from g2 and clearing g2 with White's king on e2.
+SV086	221N	Accurately describes Nf3 guarding d4, controlling e5, and preparing to castle.
+SV087	121N	Accurately describes Ne4+ checking d6 and attacking c5 and f6, but reverses protection by saying d2 and f2 shield the knight.
+SV088	211N	Accurately describes White moving the bishop from b5 to c4 eyeing f7 and controlling d5, though omits SAN Bc4 and adds meta-phrasing.
+SV089	221N	Accurately describes Qh7+ checking the d7 king and attacking h6 without inventing play.
+SV090	121N	Accurately describes Nh3 guarding f2, though inaccurately claims it prepares central play on d4 or e5.
+SV091	121N	Accurately describes Qxc1+ capturing the bishop with check, with minor inaccuracy suggesting an interposition when only Kh2 is legal.
+SV092	021Y	Falsely calls Rxf3 an exchange of a loose piece when the f3 pawn is undefended.
+SV093	221N	Accurately describes a6 challenging the b5 bishop without inventing follow-up moves.
+SV094	121N	Accurately describes Qc3+ checking c1 and pressuring f3, with minor imprecision claiming control over the back rank.
+SV095	021Y	Invents a rook on e8 from the opened-line tuple for the h8 rook.
+SV096	121N	Accurately describes axb6 capturing the queen and opening the a-file, with minor fluff about central tension.
+SV097	121N	Correctly identifies Rg1+ check and rook sacrifice, but mislabels the g-file as a diagonal for the g7 queen.
+SV098	011Y	Falsely treats White's legal captures Bxd5 and Nxd5 as Black choices.
+SV099	021Y	Invents a rook on c8 from the opened-line tuple for the a8 rook.
+SV100	221N	Accurately describes Nxe5 capturing the pawn from d7 and influencing c4, c6 and f3.

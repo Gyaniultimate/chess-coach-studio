@@ -1,0 +1,40 @@
+{
+  "total": 200,
+  "themes": {
+    "interference": 25,
+    "smotheredMate": 25,
+    "clearance": 25,
+    "zugzwang": 25,
+    "deflection": 25,
+    "fork": 25,
+    "quietMove": 25,
+    "pin": 25
+  },
+  "old": 32,
+  "new": 168,
+  "analysed": {
+    "fork": 32,
+    "pin": 35,
+    "deflection": 46,
+    "clearance": 40,
+    "interference": 39,
+    "smotheredMate": 40,
+    "quietMove": 69,
+    "zugzwang": 101
+  },
+  "probes": 5310,
+  "sides": {
+    "Black": 84,
+    "White": 116
+  },
+  "reviewers": {
+    "assistant_delegated": 198,
+    "user_chat": 2
+  },
+  "reserves": 40,
+  "plies": 2628,
+  "prompt": "board-evidence-1",
+  "training_started": false,
+  "paid_api_usd": 0,
+  "sha256": "36cce2018b09569e87a240664a9f9605c08889797eeec33d9b78f131f1d90a31"
+}

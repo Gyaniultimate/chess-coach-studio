@@ -1,0 +1,37 @@
+{
+  "release": "release_v2",
+  "count": 1100,
+  "tactical_count": 200,
+  "strategic_count": 900,
+  "modes": {
+    "analyst": 180,
+    "hint": 180,
+    "commentator": 180,
+    "teacher": 180,
+    "coach": 180
+  },
+  "areas": {
+    "opening": 87,
+    "commentary": 206,
+    "positional": 87,
+    "pawns": 87,
+    "endgame": 73,
+    "defense": 250,
+    "strategy": 86,
+    "choices": 24
+  },
+  "bands": {
+    "2": 299,
+    "1": 302,
+    "0": 299
+  },
+  "sides": {
+    "white": 550,
+    "black": 550
+  },
+  "sha256": "9dbc4f3aa11ba38092c039b83b568ab4e2d8cff6fd09f81299886d7b75e4a925",
+  "old_tactical_sha256": "36cce2018b09569e87a240664a9f9605c08889797eeec33d9b78f131f1d90a31",
+  "strategic_dev_excluded_sha256": "8ec5e649c074767dac58361e68efdc57af9a2cf165cad45ba673166f48c3e836",
+  "disjoint_verified": true,
+  "training_started": false
+}

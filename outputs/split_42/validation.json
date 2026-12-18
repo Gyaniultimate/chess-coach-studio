@@ -1,0 +1,55 @@
+{
+  "sha256": "d7daf46fc55a9260c6b88d93e9526255ca03d9024c36e14c346acd72e0520d46",
+  "total": 200,
+  "valid": 200,
+  "errors": [],
+  "duplicates": {
+    "puzzle_id": [],
+    "game_id": [],
+    "fen": []
+  },
+  "counts": {
+    "primary_theme": {
+      "zugzwang": 25,
+      "pin": 25,
+      "interference": 25,
+      "smotheredMate": 25,
+      "quietMove": 25,
+      "deflection": 25,
+      "clearance": 25,
+      "fork": 25
+    },
+    "side_to_move": {
+      "Black": 95,
+      "White": 105
+    },
+    "solution_length": {
+      "5": 89,
+      "3": 86,
+      "7": 25
+    }
+  },
+  "rating_min_median_max": [
+    801,
+    1572.5,
+    2373
+  ],
+  "rating_by_100": {
+    "1900": 11,
+    "1500": 10,
+    "2300": 7,
+    "1600": 22,
+    "1200": 21,
+    "1100": 21,
+    "2000": 10,
+    "1000": 7,
+    "1400": 22,
+    "1700": 11,
+    "2100": 8,
+    "1300": 14,
+    "900": 3,
+    "1800": 20,
+    "2200": 9,
+    "800": 4
+  }
+}
