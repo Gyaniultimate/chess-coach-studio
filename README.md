@@ -1,9 +1,9 @@
 # ♟ Chess Coach Studio — Grounded Local AI Chess Coach (Qwen3.5-9B + Stockfish 19)
 
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#4-how-to-recreate-results--run-locally)
-[![Model](https://img.shields.io/badge/Model-Qwen3.5--9B%20LoRA%20Q4__K__M-38b28e)](#1-capabilities--objective-benchmarks)
+[![Hugging Face Weights](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-v2%20GGUF%20(5.29%20GiB)-FFD21E?logoColor=black)](https://huggingface.co/gyaniultimate1729/chess-coach-qwen35-9b-v2-gguf)
 [![Engine](https://img.shields.io/badge/Engine-Stockfish%2019-202a2e)](#3-system-architecture--flowchart)
-[![Tests](https://img.shields.io/badge/Tests-55%20Python%20%2B%20JS%20Passing-2ea44f)](#run-the-test-suite)
+[![Tests](https://img.shields.io/badge/Tests-55%20Python%20%2B%20JS%20Passing-2ea44f)](#step-2-run-the-test-suite-55-python--js-ui-tests)
 
 A **100% locally running, neuro-symbolic AI chess coach** that pairs **Stockfish 19**, deterministic **`python-chess`** board-fact extraction, and a fine-tuned **`Qwen3.5-9B` (`Q4_K_M`, 5.29 GiB)** running via Ollama on a consumer 8 GB GPU (~`1.22 s/move`).
 
@@ -151,25 +151,41 @@ python -m venv venv
 .\venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-### Step 2: Run the Test Suite (55 Python + JS UI Tests)
+### Step 2: Pull the Fine-Tuned v2 Model Weights from Hugging Face
+The quantized **`chess-coach-qwen35:v2`** weights (`5.29 GiB` `Q4_K_M` GGUF) are hosted on Hugging Face at **[gyaniultimate1729/chess-coach-qwen35-9b-v2-gguf](https://huggingface.co/gyaniultimate1729/chess-coach-qwen35-9b-v2-gguf)**.
+
+**Option A — One-line Ollama pull (fastest):**
+```powershell
+ollama pull hf.co/gyaniultimate1729/chess-coach-qwen35-9b-v2-gguf:Q4_K_M
+```
+
+**Option B — Register with the exact `chess-coach-qwen35:v2` tag & `Modelfile.v2.ollama`:**
+```powershell
+# Download qwen3.5-9b-chess-coach-v2-Q4_K_M.gguf into models/chess_coach_v2/
+curl -L -o models\chess_coach_v2\qwen3.5-9b-chess-coach-v2-Q4_K_M.gguf https://huggingface.co/gyaniultimate1729/chess-coach-qwen35-9b-v2-gguf/resolve/main/qwen3.5-9b-chess-coach-v2-Q4_K_M.gguf
+cd models\chess_coach_v2
+ollama create chess-coach-qwen35:v2 -f Modelfile.v2.ollama
+```
+
+### Step 3: Run the Test Suite (55 Python + JS UI Tests)
 ```powershell
 .\venv\Scripts\python.exe -B -m unittest discover -s src -q
 node src/test_web_ui.cjs
 ```
 
-### Step 3: Reproduce Model v2 Training on Google Colab (A100)
+### Step 4: Launch Chess Coach Studio
+```powershell
+.\venv\Scripts\python.exe -B -m src.web_app --port 8765
+# Open http://127.0.0.1:8765 and select chess-coach-qwen35:v2 (or hf.co/...:Q4_K_M)
+```
+
+### Step 5 (Optional): Reproduce Model v2 Training From Scratch on Google Colab (A100)
 Everything required to reproduce `chess-coach-qwen35:v2` from `Qwen/Qwen3.5-9B@c2022362` (exact `1,100`-row balanced dataset, dual-validation `100`-row strategic + `3`-row tactical dev sets, standalone trainer with 20-step auto-resume, and `llama.cpp` `Q4_K_M` GGUF export) is bundled in `outputs/colab_bundle_v2/`:
 1. Upload `outputs/colab_bundle_v2/` to Google Drive at `MyDrive/ChessCoach/colab_bundle_v2/`.
 2. Open `outputs/colab_bundle_v2/chess_coach_qwen35_v2_colab.ipynb` in Google Colab on an **A100 GPU** runtime (`~35–55 min`, `~14.5–18 GiB` peak VRAM).
 3. Run all 5 cells to verify dataset SHA-256 (`9dbc4f3aa11ba38092c039b83b568ab4e2d8cff6fd09f81299886d7b75e4a925`), train 3 epochs (`r=16, alpha=32, lr=8e-5, accum=16, seed=42`), auto-select the best epoch via combined validation NLL (`0.7 * strategic + 0.3 * tactical`), merge to BF16, and quantize to `qwen3.5-9b-chess-coach-v2-Q4_K_M.gguf` (`5.29 GiB`).
-4. Download the GGUF to `models/chess_coach_v2/` and register it in local Ollama:
-```powershell
-cd models\chess_coach_v2
-ollama create chess-coach-qwen35:v2 -f Modelfile.v2.ollama
-```
-*(No GPU to train right away? You can test the full Studio immediately using stock `ollama pull qwen3.5:9b` and selecting `qwen3.5:9b` in the UI model dropdown!)*
 
-### Step 4: Reproduce Benchmarks (`Base` vs. `v1` vs. `v2`)
+### Step 6: Reproduce Benchmarks (`Base` vs. `v1` vs. `v2`)
 ```powershell
 # Print saved Base vs v1 vs v2 comparison table immediately
 .\venv\Scripts\python.exe -B -m src.eval_v2_suite --model chess-coach-qwen35:v2 --tag v2 --compare-only
