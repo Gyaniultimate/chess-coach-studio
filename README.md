@@ -3,7 +3,7 @@
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#4-how-to-recreate-results--run-locally)
 [![Hugging Face Weights](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-v2%20GGUF%20(5.29%20GiB)-FFD21E?logoColor=black)](https://huggingface.co/gyaniultimate1729/chess-coach-qwen35-9b-v2-gguf)
 [![Engine](https://img.shields.io/badge/Engine-Stockfish%2019-202a2e)](#3-system-architecture--flowchart)
-[![Tests](https://img.shields.io/badge/Tests-55%20Python%20%2B%20JS%20Passing-2ea44f)](#step-2-run-the-test-suite-55-python--js-ui-tests)
+[![Tests](https://img.shields.io/badge/Tests-55%20Python%20%2B%20JS%20Passing-2ea44f)](#step-3-run-the-test-suite-55-python--js-ui-tests)
 
 A **100% locally running, neuro-symbolic AI chess coach** that pairs **Stockfish 19**, deterministic **`python-chess`** board-fact extraction, and a fine-tuned **`Qwen3.5-9B` (`Q4_K_M`, 5.29 GiB)** running via Ollama on a consumer 8 GB GPU (~`1.22 s/move`).
 
